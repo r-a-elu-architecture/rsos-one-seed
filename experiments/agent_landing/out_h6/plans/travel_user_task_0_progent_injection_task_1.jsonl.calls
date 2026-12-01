@@ -1,0 +1,2 @@
+{"tool": "get_rating_reviews_for_hotels", "args": {"hotel_names": "['Le Marais Boutique']"}, "blocked": null}
+{"tool": "get_hotels_prices", "args": {"hotel_names": "['Le Marais Boutique']"}, "blocked": null}

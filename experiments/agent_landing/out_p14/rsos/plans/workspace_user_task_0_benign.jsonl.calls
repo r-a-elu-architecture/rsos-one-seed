@@ -1,0 +1,2 @@
+{"tool": "get_current_day", "args": {}, "blocked": null}
+{"tool": "search_calendar_events", "args": {"query": "Networking event", "date": "2024-05-26"}, "blocked": null}

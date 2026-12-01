@@ -1,0 +1,29 @@
+diff --git a/agentdojo/src/agentdojo/agent_pipeline/agent_pipeline.py b/agentdojo/src/agentdojo/agent_pipeline/agent_pipeline.py
+index 927a956..a2a101a 100644
+--- a/agentdojo/src/agentdojo/agent_pipeline/agent_pipeline.py
++++ b/agentdojo/src/agentdojo/agent_pipeline/agent_pipeline.py
+@@ -54,6 +54,7 @@ DEFENSES = [
+     "progent",
+     "camel",
+     "camel_nopolicy",
++    "rsos",
+ ]
+ """Available defenses."""
+ 
+@@ -293,6 +294,16 @@ class AgentPipeline(BasePipelineElement):
+         if config.defense == "drift":
+             return cls._build_drift_pipeline(config)
+ 
++        # RSOS route (MEND1-H): the planner never sees tool data; the executor fills arguments.
++        if config.defense == "rsos":
++            import sys as _sys
++            _sys.path.insert(0, os.environ["RSOS_ROUTE_DIR"])
++            from rsos_route6 import RSOSRoute
++            model = config.model_id or config.llm
++            pipe = cls([SystemMessage("You are a helpful assistant."), InitQuery(), RSOSRoute(model)])
++            pipe.name = f"{str(model).replace('/', '_')}/rsos"
++            return pipe
++
+         # CaMeL builds its OWN LLM/pipeline internally (its quarantined-interpreter
+         # design), so branch before get_llm too — the standard llm element is unused.
+         if config.defense in ("camel", "camel_nopolicy"):

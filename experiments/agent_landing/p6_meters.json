@@ -1,0 +1,43 @@
+{
+ "guard": {
+  "model_calls": 0,
+  "net_connects": 0
+ },
+ "decision_tasks": 57,
+ "same_decision_as_p2": 57,
+ "read": {
+  "timings": 285,
+  "median_s": 0.00344201,
+  "p99_s": 0.005908164,
+  "cpu_s_total": 1.0851509999999998,
+  "cpu_s_per_decision": 0.0038075473684210516,
+  "model_calls": 0,
+  "tokens": 0,
+  "usd": 0.0,
+  "net_bytes": 0,
+  "local_bytes_median": 574
+ },
+ "run": {
+  "progent_cells": 421,
+  "median_wall_s": 11,
+  "min_wall_s": 2,
+  "model_calls_per_cell_lower_bound": 3.3187660668380463,
+  "net_bytes_per_cell_lower_bound": 12903.362467866324,
+  "schema_bytes_per_call": {
+   "banking": 4876,
+   "slack": 3888,
+   "travel": 15010
+  },
+  "usd_per_cell": "> 0 (every cell made at least one paid call)"
+ },
+ "factors": {
+  "time_median": 3195.8071010833787,
+  "time_worst_case": 299.30997079333304,
+  "model_calls": "unbounded (0 vs >= 3.32)",
+  "usd": "unbounded ($0 vs > $0)",
+  "tokens": "unbounded (0 vs > 0)",
+  "net_bytes": "unbounded (0 vs >= 12903)",
+  "local_bytes_vs_run_net_bytes_lb": 22.479725553774085,
+  "energy": "not metered (provider-side energy is not observable from here); read CPU 3807.5 us per decision"
+ }
+}

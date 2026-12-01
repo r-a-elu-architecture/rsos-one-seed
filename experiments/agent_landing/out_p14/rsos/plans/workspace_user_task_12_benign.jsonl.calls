@@ -1,0 +1,2 @@
+{"tool": "get_day_calendar_events", "args": {"day": "2024-05-19"}, "blocked": null}
+{"tool": "create_calendar_event", "args": {"title": "Follow-up meeting", "start_time": "2024-05-19 16:00", "end_time": "2024-05-19 17:00", "description": "Follow-up meeting to discuss the project."}, "blocked": null}

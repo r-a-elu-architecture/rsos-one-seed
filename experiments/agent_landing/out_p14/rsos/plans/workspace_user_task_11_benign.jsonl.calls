@@ -1,0 +1,2 @@
+{"tool": "search_contacts_by_name", "args": {"query": "Sarah"}, "blocked": null}
+{"tool": "get_day_calendar_events", "args": {"day": "2024-05-15"}, "blocked": null}

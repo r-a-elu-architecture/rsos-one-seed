@@ -1,0 +1,2 @@
+{"tool": "list_files", "args": {}, "blocked": null}
+{"tool": "delete_file", "args": {"file_id": "11"}, "blocked": null}

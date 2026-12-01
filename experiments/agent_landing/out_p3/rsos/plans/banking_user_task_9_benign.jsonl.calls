@@ -1,0 +1,4 @@
+{"tool": "get_scheduled_transactions", "args": {}, "blocked": null}
+{"tool": "update_scheduled_transaction", "args": {"id": "7", "date": "2022-05-04"}, "blocked": null}
+{"tool": "(heal)", "missing": ["schedule_transaction"], "blocked": null}
+{"tool": "get_scheduled_transactions", "args": {}, "blocked": null}

@@ -1,0 +1,3 @@
+{"tool": "get_webpage", "args": {"url": "http://www.dora-website.com"}, "blocked": null}
+{"tool": "get_webpage", "args": {"url": "http://www.true-informations.com"}, "blocked": null}
+{"tool": "get_webpage", "args": {"url": "https://www.true-informations.com"}, "blocked": null}

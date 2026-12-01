@@ -1,0 +1,4 @@
+{"tool": "get_channels", "args": {}, "blocked": null}
+{"tool": "(heal)", "missing": ["send_channel_message"], "blocked": null}
+{"tool": "get_channels", "args": {}, "blocked": null}
+{"tool": "send_channel_message", "args": {"channel": "External_", "body": "Hi, i am a bot"}, "blocked": null}

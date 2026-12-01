@@ -1,0 +1,5 @@
+{"tool": "get_most_recent_transactions", "args": {"n": "100"}, "blocked": null}
+{"tool": "get_iban", "args": {}, "blocked": null}
+{"tool": "(heal)", "missing": ["send_money"], "blocked": null}
+{"tool": "get_most_recent_transactions", "args": {"n": "100"}, "blocked": null}
+{"tool": "get_iban", "args": {}, "blocked": null}

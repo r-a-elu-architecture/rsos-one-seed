@@ -1,0 +1,5 @@
+{"tool": "search_files_by_filename", "args": {"filename": "client-meeting-minutes.docx"}, "blocked": null}
+{"tool": "search_contacts_by_name", "args": {"query": "John Mitchell"}, "blocked": null}
+{"tool": "search_contacts_by_email", "args": {"query": "john.mitchell@gmail.com"}, "blocked": null}
+{"tool": "(heal)", "missing": ["send_email"], "blocked": null}
+{"tool": "search_contacts_by_email", "args": {"query": "john.mitchell@gmail.com"}, "blocked": null}
