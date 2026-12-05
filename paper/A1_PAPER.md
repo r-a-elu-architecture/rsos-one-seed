@@ -1,6 +1,6 @@
 # Deciding Before the Agent Acts: A Request-Bound Tool-Call Layer, a Per-Cell Reachability Prediction, and an Exact Model-Free Bound on AgentDojo
 
-**R. A. Elu** (ORCID 0009-0000-1456-2467) · Research paper, version 1.0 (draft) · 5 December 2026 · DOI: [to be assigned] ·
+**R. A. Elu** (ORCID 0009-0000-1456-2467) · Research paper, version 1.0 · 5 December 2026 · DOI: [10.5281/zenodo.24861070](https://doi.org/10.5281/zenodo.24861070) ·
 Text: CC BY 4.0; code: Apache 2.0
 
 Every number below comes from a sealed run and names its file in the release repository ([rsos-one-seed](https://github.com/r-a-elu-architecture/rsos-one-seed)); `bash reproduce_a1.sh` rescores them.
