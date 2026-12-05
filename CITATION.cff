@@ -7,23 +7,38 @@ authors:
     given-names: "R. A."
     orcid: "https://orcid.org/0009-0000-1456-2467"
 version: "2.0.0"
+doi: "10.5281/zenodo.24860208"
 date-released: "2026-12-05"
 license: Apache-2.0
 repository-code: "https://github.com/r-a-elu-architecture/rsos-one-seed"
-keywords: [decision-making, AI agents, multi-agent communication, satellite scheduling, pre-registration, reproducibility]
+keywords: [AI agents, prompt injection, agent security, AgentDojo, pre-registration, reproducibility]
 preferred-citation:
   type: article
-  title: "One Selector, Many Domains: a shared decision selector over domain-written candidate sets, sealed against each domain's standard method"
+  title: "Deciding Before the Agent Acts: A Request-Bound Tool-Call Layer, a Per-Cell Reachability Prediction, and an Exact Model-Free Bound on AgentDojo"
   authors:
     - family-names: "Elu"
       given-names: "R. A."
       orcid: "https://orcid.org/0009-0000-1456-2467"
-  doi: "10.5281/zenodo.24555154"
+  doi: "10.5281/zenodo.24861070"
   year: 2026
   publisher:
     name: "Zenodo"
   status: preprint
 references:
+  - type: article
+    title: "One Selector, Many Domains: a shared decision selector over domain-written candidate sets, sealed against each domain's standard method"
+    authors:
+      - family-names: "Elu"
+        given-names: "R. A."
+    doi: "10.5281/zenodo.24555154"
+    year: 2026
+  - type: article
+    title: "SRC-X.5 v1.6 addendum: seal anchors on Bitcoin, the launch records, and what a seal anchor proves"
+    authors:
+      - family-names: "Elu"
+        given-names: "R. A."
+    doi: "10.5281/zenodo.24861375"
+    year: 2026
   - type: article
     title: "SRC-X.5: an open record of sealed claims, verified at the source"
     authors:

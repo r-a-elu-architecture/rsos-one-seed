@@ -7,6 +7,8 @@
 
 Every miss is published beside the hits; the six fields, with what did not hold in each, are on the site.
 
+**Paper (A1):** [doi:10.5281/zenodo.24861070](https://doi.org/10.5281/zenodo.24861070) · **This release (v2.0.0):** [doi:10.5281/zenodo.24860208](https://doi.org/10.5281/zenodo.24860208) · **Site:** https://r-a-elu-architecture.github.io/rsos-one-seed/
+
 The first field in depth: an agent decision layer that says, before the agent acts, which attacks cannot land.
 
 v1.0.0 (doi:10.5281/zenodo.24557491; its README: [README_V1.md](README_V1.md)) showed one decision selector across ten domains. v2 is about one layer: it sits at
