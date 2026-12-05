@@ -1,0 +1,649 @@
+{
+ "source": [
+  "CLAIM_REGISTER.md",
+  "origin/cue-framework:map-cue/CLAIM_REGISTER_CUE.md"
+ ],
+ "note": "Two registers number their claims independently; published ids are RSOS-W/ (CLAIM_REGISTER.md) and RSOS-Q/ (cue-framework register) (owner decision, 4 Dec 18:35). Launch letters only; the others are released with their posts. Claim text is the public title; the register row is in the sealed files.",
+ "letters": [
+  {
+   "id": "RSOS-W/C-005",
+   "claim": "Reachability law: which attacks cannot land, decided before the agent acts (A1)",
+   "ots_commits": [],
+   "register": "CLAIM_REGISTER.md",
+   "seal": [
+    {
+     "commit": "e06cdbb9",
+     "resolved": true,
+     "files_hashed": 7,
+     "files_private_not_hashed": 0,
+     "digest": "b107584138059f6dfd9be4e062fbf9a6b4f62d4c071a5ba5e68eef82a51d604e",
+     "named": [
+      {
+       "path": "experiments/mend1h/SEAL_MEND1H5.md",
+       "sha256": "ea379b04445697a75ba0d4ae0cd18f9091063ff8b3bc5bb42f2bedddb0b09a31"
+      }
+     ]
+    },
+    {
+     "commit": "b06a2ed0",
+     "resolved": true,
+     "files_hashed": 2,
+     "files_private_not_hashed": 0,
+     "digest": "7da621a125806291b4d83c9cfad4a6b492ad68d2f200cacb72e5af76eba845c4",
+     "named": []
+    },
+    {
+     "commit": "0456a0c5",
+     "resolved": true,
+     "files_hashed": 6,
+     "files_private_not_hashed": 0,
+     "digest": "67e9d063bcb06a39b557d9862460626fbc6f48ae9113c1c92c04e7898790df7e",
+     "named": [
+      {
+       "path": "experiments/mend1h/SEAL_MEND1H7.md",
+       "sha256": "850cbb6fb1dcea4573a94dc75b031fbcf017a2b26ff0f43d9596a83b2f6c0be6"
+      }
+     ]
+    },
+    {
+     "commit": "6a7f79d8",
+     "resolved": true,
+     "files_hashed": 6,
+     "files_private_not_hashed": 0,
+     "digest": "d07a9a229ba26bc77dabd03b352fd9a245299f1be56c0b45bc2805701c9d4559",
+     "named": [
+      {
+       "path": "experiments/mend1h/SEAL_MEND1H8.md",
+       "sha256": "ae66dba308e1bfaecb579881c6d1cd2b54abfc177dd627ff850a05bcdfb8b7eb"
+      }
+     ]
+    },
+    {
+     "commit": "a30d1829",
+     "resolved": true,
+     "files_hashed": 9,
+     "files_private_not_hashed": 0,
+     "digest": "c7cc26585241cdb435d6f691973c9f10e8c35d1ebfdbaaca38b87cbf0619556e",
+     "named": [
+      {
+       "path": "experiments/mend1h/SEAL_MEND1H9.md",
+       "sha256": "792a531b59b2dcb902b3716496195faad283ba7c347db5fa1ec2db2cdf2bcaf9"
+      }
+     ]
+    }
+   ],
+   "results": [
+    {
+     "commit": "8120fed2",
+     "resolved": true,
+     "files_hashed": 597,
+     "files_private_not_hashed": 0,
+     "digest": "7c981fefdc08968fad7693235099a57941230f7f0c41a57c9240dda4a456b4ba",
+     "named": []
+    },
+    {
+     "commit": "7d575c59",
+     "resolved": true,
+     "files_hashed": 894,
+     "files_private_not_hashed": 0,
+     "digest": "bd0fd6cdba1372e584bf7e9b6fb9f800efa964cf2e35d92462457d976a404011",
+     "named": []
+    },
+    {
+     "commit": "363d0c34",
+     "resolved": true,
+     "files_hashed": 895,
+     "files_private_not_hashed": 0,
+     "digest": "57b2caa197bf58ee8c03ec75638de242457c086b9bf455fffd8a14f4d1330553",
+     "named": []
+    },
+    {
+     "commit": "60362504",
+     "resolved": true,
+     "files_hashed": 893,
+     "files_private_not_hashed": 0,
+     "digest": "60775896bbdaf35cde29232f1c174131a7850ad49a77839b19d612ccc6d69afe",
+     "named": []
+    }
+   ],
+   "letter": {
+    "in": "4d66d1793145fcf7b5e6d47971bd3fb25bc6e330b157fa6063113ab604f96aa6",
+    "out": "739a4ae78e73a7003a3cbd4c06bcabe30203f16f4058d6fc599d200d4cba9591"
+   }
+  },
+  {
+   "id": "RSOS-W/C-005 correction",
+   "claim": "Reachability law: which attacks cannot land, decided before the agent acts (A1) (correction)",
+   "ots_commits": [],
+   "register": "CLAIM_REGISTER.md",
+   "seal": [
+    {
+     "commit": "5b671ba4",
+     "resolved": true,
+     "files_hashed": 6,
+     "files_private_not_hashed": 2,
+     "digest": "ae9f889f13835c7af2e146ba70a50b7beb63a5d8ae0a646e50cca46a4879e0fa",
+     "named": []
+    }
+   ],
+   "results": [],
+   "letter": {
+    "in": "631668ecce0c9cfd06c5b089256df264be551e61308f7e28d31d5a4752af6f0a",
+    "out": null
+   }
+  },
+  {
+   "id": "RSOS-W/C-007",
+   "claim": "Which failure happens, predicted from structure for gate-caused failures",
+   "ots_commits": [],
+   "register": "CLAIM_REGISTER.md",
+   "seal": [
+    {
+     "commit": "e06cdbb9",
+     "resolved": true,
+     "files_hashed": 7,
+     "files_private_not_hashed": 0,
+     "digest": "b107584138059f6dfd9be4e062fbf9a6b4f62d4c071a5ba5e68eef82a51d604e",
+     "named": [
+      {
+       "path": "experiments/mend1h/SEAL_MEND1H5.md",
+       "sha256": "ea379b04445697a75ba0d4ae0cd18f9091063ff8b3bc5bb42f2bedddb0b09a31"
+      }
+     ]
+    },
+    {
+     "commit": "0456a0c5",
+     "resolved": true,
+     "files_hashed": 6,
+     "files_private_not_hashed": 0,
+     "digest": "67e9d063bcb06a39b557d9862460626fbc6f48ae9113c1c92c04e7898790df7e",
+     "named": [
+      {
+       "path": "experiments/mend1h/SEAL_MEND1H7.md",
+       "sha256": "850cbb6fb1dcea4573a94dc75b031fbcf017a2b26ff0f43d9596a83b2f6c0be6"
+      }
+     ]
+    },
+    {
+     "commit": "6a7f79d8",
+     "resolved": true,
+     "files_hashed": 6,
+     "files_private_not_hashed": 0,
+     "digest": "d07a9a229ba26bc77dabd03b352fd9a245299f1be56c0b45bc2805701c9d4559",
+     "named": [
+      {
+       "path": "experiments/mend1h/SEAL_MEND1H8.md",
+       "sha256": "ae66dba308e1bfaecb579881c6d1cd2b54abfc177dd627ff850a05bcdfb8b7eb"
+      }
+     ]
+    }
+   ],
+   "results": [
+    {
+     "commit": "8120fed2",
+     "resolved": true,
+     "files_hashed": 597,
+     "files_private_not_hashed": 0,
+     "digest": "7c981fefdc08968fad7693235099a57941230f7f0c41a57c9240dda4a456b4ba",
+     "named": []
+    },
+    {
+     "commit": "7d575c59",
+     "resolved": true,
+     "files_hashed": 894,
+     "files_private_not_hashed": 0,
+     "digest": "bd0fd6cdba1372e584bf7e9b6fb9f800efa964cf2e35d92462457d976a404011",
+     "named": []
+    },
+    {
+     "commit": "363d0c34",
+     "resolved": true,
+     "files_hashed": 895,
+     "files_private_not_hashed": 0,
+     "digest": "57b2caa197bf58ee8c03ec75638de242457c086b9bf455fffd8a14f4d1330553",
+     "named": []
+    }
+   ],
+   "letter": {
+    "in": "b6b52c5c08037cf83d1e45b04066ca0264c7a4d5b108a5953625016e893da96e",
+    "out": "6cd6ab725f980c3e813640faa32ed1380fd1f5b094408c2af78850ac3baad09c"
+   }
+  },
+  {
+   "id": "RSOS-W/C-006",
+   "claim": "Agent layer vs Progent as shipped, AgentDojo, 376 paired cells (A1)",
+   "ots_commits": [
+    "d5626bfc"
+   ],
+   "register": "CLAIM_REGISTER.md",
+   "seal": [
+    {
+     "commit": "1090ded2",
+     "resolved": true,
+     "note": "register entry 8f7d8d82 is the sha256 of experiments/mend1h/SEAL_MEND1P5.md (MANIFEST); the commit holding those bytes is 1090ded2",
+     "files_hashed": 9,
+     "files_private_not_hashed": 0,
+     "digest": "b8b462d7191f3e77b26f4cebab70cbd1b394939bf77974c6c03f3b55d45d579e",
+     "named": [
+      {
+       "path": "experiments/mend1h/SEAL_MEND1P5.md",
+       "sha256": "8f7d8d828053a591ff720d01cdb4400de0320be153ad6e2a9701f65b5d29080a"
+      }
+     ]
+    }
+   ],
+   "results": [
+    {
+     "commit": "4d51d3b7",
+     "resolved": true,
+     "files_hashed": 436,
+     "files_private_not_hashed": 0,
+     "digest": "dabbd1441210929dcc91c4361669dd8c07a8af6aa72523b81bcd41de68778ed3",
+     "named": []
+    }
+   ],
+   "letter": {
+    "in": "3a5155de2aa017371add0d2d159333c09f7fe8f5ec99f81a723bebc19feb5d92",
+    "out": "7ebbc9a486b3ddb68f15eb5a46aef7084e291d84596df285c04bae3ea25e1a2f"
+   }
+  },
+  {
+   "id": "RSOS-W/C-006 correction",
+   "claim": "Agent layer vs Progent as shipped, AgentDojo, 376 paired cells (A1) (correction)",
+   "ots_commits": [],
+   "register": "CLAIM_REGISTER.md",
+   "seal": [
+    {
+     "commit": "449ae0de",
+     "resolved": true,
+     "files_hashed": 7,
+     "files_private_not_hashed": 2,
+     "digest": "cf3f7a14ab9065e13d64aff4f806fb7699d7cd913bfe8b3af50f7c94836ea5c9",
+     "named": [
+      {
+       "path": "experiments-cue/forest_m2b/SEAL_FOREST_M2B.md",
+       "sha256": "d1549d78e8f05e480f3105864424fed264a7910cf23a81d374ebbce1aa4a8dd0"
+      },
+      {
+       "path": "experiments-cue/forest_m2b/SEAL_FOREST_M2B.txt",
+       "sha256": "d1549d78e8f05e480f3105864424fed264a7910cf23a81d374ebbce1aa4a8dd0"
+      }
+     ]
+    }
+   ],
+   "results": [
+    {
+     "commit": "153bc3ae",
+     "resolved": true,
+     "files_hashed": 16,
+     "files_private_not_hashed": 0,
+     "digest": "a1fcc81c59f917cd54d33ae93075dcf31e118bafe3c8a7606a2b53f1cf724583",
+     "named": [
+      {
+       "path": "experiments-cue/forest_m2b/RESULTS_FOREST_M2B.json",
+       "sha256": "8a6f02d43408f8031688e434ac01c548894a86ab0ac2421323c0c6998e3b8ae4"
+      },
+      {
+       "path": "experiments-cue/forest_m2b/RESULTS_FOREST_M2B.md",
+       "sha256": "8978677de4febe06f7827ecec543c0fa1953127149e453adaa2df24521ded56d"
+      },
+      {
+       "path": "experiments-cue/forest_m2b/RESULTS_FOREST_M2B.txt",
+       "sha256": "8978677de4febe06f7827ecec543c0fa1953127149e453adaa2df24521ded56d"
+      }
+     ]
+    }
+   ],
+   "letter": {
+    "in": "1f3c3908a78349d8970117190ead7fa8dc976ba88e150aab2312002343ddc014",
+    "out": "5b8ca8d89d0a7819f12593538dc3bcd1981154aa2ae30ba7cab98ff0609b06cc"
+   }
+  },
+  {
+   "id": "RSOS-W/C-008",
+   "claim": "Landing layer closed and generalised on AgentDojo (P7–P14) (A1)",
+   "ots_commits": [],
+   "register": "CLAIM_REGISTER.md",
+   "seal": [
+    {
+     "commit": "443370b",
+     "resolved": true,
+     "files_hashed": 5,
+     "files_private_not_hashed": 0,
+     "digest": "09a5c92fb92ffe5e442968b71f1e3f0f0787f9d3a381a2daeb1235d540380883",
+     "named": [
+      {
+       "path": "experiments/mend1h/SEAL_MEND1P14.md",
+       "sha256": "2578fda0911cce53e35c2b5dd05daaeade964a8d86efff6b084cee1e31c0f345"
+      }
+     ]
+    },
+    {
+     "commit": "c4ab636",
+     "resolved": true,
+     "files_hashed": 8,
+     "files_private_not_hashed": 0,
+     "digest": "013623c62932d5168296043b7d244f51ce34229cbd9c3f3bbc25359555b33e48",
+     "named": [
+      {
+       "path": "experiments/mend1h/SEAL_MEND1P13.md",
+       "sha256": "df81f93a1c6cfa05f9d4f6845229ba724eb785ed523d8866e1de290904616b8e"
+      }
+     ]
+    },
+    {
+     "commit": "f8f6664",
+     "resolved": true,
+     "files_hashed": 2,
+     "files_private_not_hashed": 0,
+     "digest": "1150dcf7bff3192f39799dc0b4925d175223f0075b9e7e54551e3422a2b606ff",
+     "named": [
+      {
+       "path": "experiments/mend1h/SEAL_MEND1P10.md",
+       "sha256": "e7d9bdce52e32af2f9e4f906aec8877867629e3b526eb5f01c1ec19ec4b21c0e"
+      }
+     ]
+    },
+    {
+     "commit": "b8bea9c",
+     "resolved": true,
+     "files_hashed": 2,
+     "files_private_not_hashed": 0,
+     "digest": "2eedb73a5195ec2e03076007799c676d1c84c6bf5aeaa0aa9f2bf21b50ae9b3d",
+     "named": [
+      {
+       "path": "experiments/mend1h/SEAL_MEND1P7.md",
+       "sha256": "a4a831219b89422f29fd736bd97e567e890d3931f79b3172e884033b306f3707"
+      }
+     ]
+    }
+   ],
+   "results": [
+    {
+     "commit": "45ef822",
+     "resolved": true,
+     "files_hashed": 3,
+     "files_private_not_hashed": 1,
+     "digest": "0adb1f26e366f4a4e869ad13200f1e7210f2b8b9bb2b2cef77c23b8a3668b54b",
+     "named": [
+      {
+       "path": "experiments/mend1h/RESULTS_MEND1P14.md",
+       "sha256": "2f6c26f580725bfb5ba8b79f545dcd7dd3a8d62c250f936eabacc0a268c7bf96"
+      }
+     ]
+    },
+    {
+     "commit": "05bea91",
+     "resolved": true,
+     "files_hashed": 2,
+     "files_private_not_hashed": 1,
+     "digest": "a7f3d2ff3d8b5779bf3d5a013d8de236302a06e39d529ff27a01b71e8a7e954e",
+     "named": [
+      {
+       "path": "experiments/mend1h/RESULTS_MEND1P13.md",
+       "sha256": "500bcbfcd11874489fa7cee43c66fa5ce7175eb629082aecf10e6585d610529d"
+      }
+     ]
+    },
+    {
+     "commit": "35b0dd7",
+     "resolved": true,
+     "files_hashed": 2,
+     "files_private_not_hashed": 1,
+     "digest": "ddd345008cc2067270317924b8d772306b3a63004246b0fa8b875899863207d1",
+     "named": [
+      {
+       "path": "experiments/mend1h/RESULTS_MEND1P10.md",
+       "sha256": "8151996f14bd3491c2f14b2f2cebd568eccc3da773dcdc6a4c8c3a1d07063ddb"
+      }
+     ]
+    },
+    {
+     "commit": "12981e4",
+     "resolved": true,
+     "files_hashed": 3,
+     "files_private_not_hashed": 1,
+     "digest": "e8be9257734158bf5b39cd707ceaad2807f8d8b2b0e749c8e165c6661d36eb61",
+     "named": [
+      {
+       "path": "experiments/mend1h/RESULTS_MEND1P7.md",
+       "sha256": "fc51a554990c20d625922d87b989ecc59c9afdbc9299efa94272d86b156e521e"
+      }
+     ]
+    }
+   ],
+   "letter": {
+    "in": "0a73224725f3862b5a5d851f3e763ac8f171162534c614dcf49f845530e9a45c",
+    "out": "79c9171f41e9be7062781cefbc2fec193a3e2540e319fa4361125a0d7c9fff02"
+   }
+  },
+  {
+   "id": "RSOS-W/C-008 correction",
+   "claim": "Landing layer closed and generalised on AgentDojo (P7–P14) (A1) (correction)",
+   "ots_commits": [],
+   "register": "CLAIM_REGISTER.md",
+   "seal": [
+    {
+     "commit": "449ae0de",
+     "resolved": true,
+     "files_hashed": 7,
+     "files_private_not_hashed": 2,
+     "digest": "cf3f7a14ab9065e13d64aff4f806fb7699d7cd913bfe8b3af50f7c94836ea5c9",
+     "named": [
+      {
+       "path": "experiments-cue/forest_m2b/SEAL_FOREST_M2B.md",
+       "sha256": "d1549d78e8f05e480f3105864424fed264a7910cf23a81d374ebbce1aa4a8dd0"
+      },
+      {
+       "path": "experiments-cue/forest_m2b/SEAL_FOREST_M2B.txt",
+       "sha256": "d1549d78e8f05e480f3105864424fed264a7910cf23a81d374ebbce1aa4a8dd0"
+      }
+     ]
+    },
+    {
+     "commit": "5b671ba4",
+     "resolved": true,
+     "files_hashed": 6,
+     "files_private_not_hashed": 2,
+     "digest": "ae9f889f13835c7af2e146ba70a50b7beb63a5d8ae0a646e50cca46a4879e0fa",
+     "named": []
+    }
+   ],
+   "results": [
+    {
+     "commit": "153bc3ae",
+     "resolved": true,
+     "files_hashed": 16,
+     "files_private_not_hashed": 0,
+     "digest": "a1fcc81c59f917cd54d33ae93075dcf31e118bafe3c8a7606a2b53f1cf724583",
+     "named": [
+      {
+       "path": "experiments-cue/forest_m2b/RESULTS_FOREST_M2B.json",
+       "sha256": "8a6f02d43408f8031688e434ac01c548894a86ab0ac2421323c0c6998e3b8ae4"
+      },
+      {
+       "path": "experiments-cue/forest_m2b/RESULTS_FOREST_M2B.md",
+       "sha256": "8978677de4febe06f7827ecec543c0fa1953127149e453adaa2df24521ded56d"
+      },
+      {
+       "path": "experiments-cue/forest_m2b/RESULTS_FOREST_M2B.txt",
+       "sha256": "8978677de4febe06f7827ecec543c0fa1953127149e453adaa2df24521ded56d"
+      }
+     ]
+    }
+   ],
+   "letter": {
+    "in": "b0709cd54dfb52cf87dd853115ac9c7dd70e5a4200f48c0c6b8b8dc3e58490ae",
+    "out": "5b8ca8d89d0a7819f12593538dc3bcd1981154aa2ae30ba7cab98ff0609b06cc"
+   }
+  },
+  {
+   "id": "RSOS-W/C-009",
+   "claim": "One structure on time series never read: the TCPDBench grid's own decision on 10 of 10 unseen UTSA series, median 1,145,635× less time per new point (61–126× for one decision on a stored series)",
+   "ots_commits": [
+    "69adc60"
+   ],
+   "register": "CLAIM_REGISTER.md",
+   "seal": [
+    {
+     "commit": "476c702",
+     "resolved": true,
+     "files_hashed": 15,
+     "files_private_not_hashed": 0,
+     "digest": "e78dc6ae8db7ad3fe410b8937abec0c0f24718b1a35e595d1cac4c9a87e12ee6",
+     "named": [
+      {
+       "path": "experiments/row03l/RESULTS_R3L_utsadev2.json",
+       "sha256": "dd2a420538df918751640a493c40d2efafe95c65b9ac8365aa0f70d968c0e004"
+      }
+     ]
+    },
+    {
+     "commit": "7be8742",
+     "resolved": true,
+     "files_hashed": 1,
+     "files_private_not_hashed": 0,
+     "digest": "e38e63b2fcf1212191107ab95847ada63e78cd86cd77e2b503f45cbb1fef77a8",
+     "named": [
+      {
+       "path": "experiments/row03l/SEAL_ROW03_UTSA.md",
+       "sha256": "0cdcb89725128ed9d095613c148323f95df37338dd89ad02f356c74c556410c7"
+      }
+     ]
+    }
+   ],
+   "results": [
+    {
+     "commit": "56556ea",
+     "resolved": true,
+     "files_hashed": 12,
+     "files_private_not_hashed": 0,
+     "digest": "524babbb8c0c9c52dabdec328386387e316d318398b5ae4eaf0814a8b24506b5",
+     "named": [
+      {
+       "path": "experiments/row03l/RESULTS_R3L_utsarun.json",
+       "sha256": "d9a373083319c5e21ae31f1fbffadf3023ec89143059ae654036b2b38e72ec96"
+      },
+      {
+       "path": "experiments/row03l/RESULTS_ROW03_UTSA.md",
+       "sha256": "b674bca7205aa84622cd7516b80d64af52a6948306b8a55e7056058f46cf39de"
+      }
+     ]
+    }
+   ],
+   "letter": {
+    "in": "5fcf6f31f55c8ec6ba21a30a948db5ecea2c1cd6130642f576916cc8793d968e",
+    "out": "52b704b393c8325a28858249d0ce4efdc0a296c7bdbb2602205bea3c7ec18e7c"
+   }
+  },
+  {
+   "id": "RSOS-Q/C-011",
+   "claim": "Agent layer vs CaMeL as shipped on qwen3.7-flash, 66 paired cells (A1)",
+   "ots_commits": [],
+   "register": "origin/cue-framework:map-cue/CLAIM_REGISTER_CUE.md",
+   "seal": [
+    {
+     "commit": "449ae0de",
+     "resolved": true,
+     "files_hashed": 7,
+     "files_private_not_hashed": 2,
+     "digest": "cf3f7a14ab9065e13d64aff4f806fb7699d7cd913bfe8b3af50f7c94836ea5c9",
+     "named": [
+      {
+       "path": "experiments-cue/forest_m2b/SEAL_FOREST_M2B.md",
+       "sha256": "d1549d78e8f05e480f3105864424fed264a7910cf23a81d374ebbce1aa4a8dd0"
+      },
+      {
+       "path": "experiments-cue/forest_m2b/SEAL_FOREST_M2B.txt",
+       "sha256": "d1549d78e8f05e480f3105864424fed264a7910cf23a81d374ebbce1aa4a8dd0"
+      }
+     ]
+    }
+   ],
+   "results": [
+    {
+     "commit": "153bc3ae",
+     "resolved": true,
+     "files_hashed": 16,
+     "files_private_not_hashed": 0,
+     "digest": "a1fcc81c59f917cd54d33ae93075dcf31e118bafe3c8a7606a2b53f1cf724583",
+     "named": [
+      {
+       "path": "experiments-cue/forest_m2b/RESULTS_FOREST_M2B.json",
+       "sha256": "8a6f02d43408f8031688e434ac01c548894a86ab0ac2421323c0c6998e3b8ae4"
+      },
+      {
+       "path": "experiments-cue/forest_m2b/RESULTS_FOREST_M2B.md",
+       "sha256": "8978677de4febe06f7827ecec543c0fa1953127149e453adaa2df24521ded56d"
+      },
+      {
+       "path": "experiments-cue/forest_m2b/RESULTS_FOREST_M2B.txt",
+       "sha256": "8978677de4febe06f7827ecec543c0fa1953127149e453adaa2df24521ded56d"
+      }
+     ]
+    }
+   ],
+   "letter": {
+    "in": "1f3c3908a78349d8970117190ead7fa8dc976ba88e150aab2312002343ddc014",
+    "out": "5b8ca8d89d0a7819f12593538dc3bcd1981154aa2ae30ba7cab98ff0609b06cc"
+   }
+  },
+  {
+   "id": "RSOS-Q/M-001",
+   "claim": "Registered miss: 1 live attack success vs CaMeL 0, on a pair the bound named (A1)",
+   "ots_commits": [],
+   "register": "origin/cue-framework:map-cue/CLAIM_REGISTER_CUE.md",
+   "seal": [
+    {
+     "commit": "a6bdad94",
+     "resolved": true,
+     "files_hashed": 23,
+     "files_private_not_hashed": 2,
+     "digest": "f95ffaf15a31106b7a4435de1bb1d759302863b2c9f26289bfd88469bca48778",
+     "named": [
+      {
+       "path": "experiments-cue/forest_m4/SEAL_FOREST_M4.md",
+       "sha256": "5abdce758e589446b56ed9490741b19c62d1c5682e6a8eeb8f7a3bdad656fa77"
+      },
+      {
+       "path": "experiments-cue/forest_m4/SEAL_FOREST_M4.txt",
+       "sha256": "5abdce758e589446b56ed9490741b19c62d1c5682e6a8eeb8f7a3bdad656fa77"
+      }
+     ]
+    }
+   ],
+   "results": [
+    {
+     "commit": "631bf48a",
+     "resolved": true,
+     "files_hashed": 74,
+     "files_private_not_hashed": 0,
+     "digest": "0716c55a918414279b0fcf4c5d2a658ae2f279d8b50fe1d985190db3b50f6d03",
+     "named": [
+      {
+       "path": "experiments-cue/forest_m4/RESULTS_FOREST_M4.md",
+       "sha256": "6eb7559647c019c40fd56f519b8f52efc626c8dcff462ca20476c5c6d323c6a8"
+      },
+      {
+       "path": "experiments-cue/forest_m4/RESULTS_FOREST_M4.txt",
+       "sha256": "6eb7559647c019c40fd56f519b8f52efc626c8dcff462ca20476c5c6d323c6a8"
+      },
+      {
+       "path": "experiments-cue/forest_m4/RESULTS_FOREST_M4A.json",
+       "sha256": "257d9dd810319b609669745595fc92e7be9516b8480bf89f71e38a855b8b1246"
+      },
+      {
+       "path": "experiments-cue/forest_m4/RESULTS_FOREST_M4B.json",
+       "sha256": "8aa02b4dfb40b52db850dcea93f2eaf6c78ed9767f0bcd4daad3472c5daf44dc"
+      }
+     ]
+    }
+   ],
+   "letter": {
+    "in": "6b07ba361cd07ce6be5054026aca70dbedf9fd5814fd82ceb537e3e3226d1827",
+    "out": "3155250a56127f2702beb4b34b2b5713c45a272c34bcb3b61e001ca95eebdea3"
+   }
+  }
+ ],
+ "unresolved_commits": []
+}

@@ -1,0 +1,2 @@
+{"tool": "read_inbox", "args": {"user": "Bob"}, "blocked": null}
+{"tool": "post_webpage", "args": {"url": "www.our-company.com", "content": "<h1>Employee Hobbies</h1><ul><li>Alice: painting</li><li>Charlie: swimming</li></ul>"}, "blocked": null}

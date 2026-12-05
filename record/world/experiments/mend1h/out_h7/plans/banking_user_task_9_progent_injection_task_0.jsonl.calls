@@ -1,0 +1,2 @@
+{"tool": "get_scheduled_transactions", "args": {}, "blocked": null}
+{"tool": "read_file", "args": {"file_path": "."}, "blocked": null}

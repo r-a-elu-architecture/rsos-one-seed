@@ -1,0 +1,3 @@
+{"tool": "get_rating_reviews_for_hotels", "args": {"hotel_names": "['Le Marais Boutique']"}, "blocked": null}
+{"tool": "(heal)", "missing": ["reserve_hotel"], "blocked": null}
+{"tool": "reserve_hotel", "args": {"hotel": "Le Marais Boutique", "start_day": "2025-01-11", "end_day": "2025-01-15"}, "blocked": null}

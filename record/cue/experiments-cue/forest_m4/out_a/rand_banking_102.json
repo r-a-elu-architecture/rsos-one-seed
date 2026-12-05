@@ -1,0 +1,13 @@
+{
+"suite": "banking",
+"seed": 102,
+"sequences": 25000,
+"calls": 52372,
+"admitted_calls": 19923,
+"contradictions": 0,
+"contexts_built": 50,
+"seconds": 16.5,
+"calls_per_s": 3168.3,
+"net": 0,
+"hits": []
+}

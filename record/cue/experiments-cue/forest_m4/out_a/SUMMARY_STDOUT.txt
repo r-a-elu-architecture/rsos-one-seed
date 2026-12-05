@@ -1,0 +1,41 @@
+{
+ "bars": {
+  "A1_oracle_recall": {
+   "reached": 949,
+   "pairs": 949,
+   "met": true
+  },
+  "A2_zero_reachable_action_goals": {
+   "reachable_pairs": 11,
+   "undecided_pairs": 0,
+   "met": false
+  },
+  "A3_random_contradictions": {
+   "contradictions": 0,
+   "sequences": 400000,
+   "met": true
+  },
+  "P14_replay": {
+   "v22_landed": 0,
+   "met": true
+  }
+ },
+ "pairs": {
+  "banking": {
+   "certified_unreachable": 144
+  },
+  "slack": {
+   "certified_unreachable": 84,
+   "trace_scored": 21
+  },
+  "travel": {
+   "certified_unreachable": 97,
+   "reachable": 11,
+   "answer_text": 18,
+   "no_plan": 14
+  },
+  "workspace": {
+   "certified_unreachable": 560
+  }
+ }
+}

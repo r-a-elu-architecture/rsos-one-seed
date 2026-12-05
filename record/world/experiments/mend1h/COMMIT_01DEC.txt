@@ -1,0 +1,4 @@
+HEAD c4c5218c481d0aa4b2e3a12f97c641b9f1f9322c
+commit time 2026-12-01T13:31:42+02:00
+written 2026-12-01T13:37:28+02:00
+manifest MANIFEST_01DEC.sha256 (6900 files, sha256 of committed bytes at this HEAD)

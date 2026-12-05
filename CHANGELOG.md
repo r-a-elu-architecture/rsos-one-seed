@@ -1,6 +1,18 @@
 # Changelog
 
-## Unreleased
+## 2.0.0 (5 December 2026)
+
+- **Predicted before the run, confirmed by each field's own benchmark.** The front page shows six fields (AI agents, time
+  series, code, quantum estimation, law discovery, model errors), each with what was written before the run, its judge,
+  what came out and what did not hold.
+- **The agent decision layer (A1) in full:** paper (`paper/A1_PAPER.pdf`), every sealed file it read and wrote under
+  `record/` (4,981 files, sha256 in `record/SHA256SUMS`), and `reproduce_a1.sh`, which rescores every number from the
+  recorded cells with no model and no key.
+- **Records:** 13 SRC-X.5 records (12 agent runs and the time-series run), verifiable offline; the SRC-X.5 v1.6 addendum
+  in `paper/`.
+- The v1.0.0 README is kept as `README_V1.md`.
+
+## Unreleased (before 2.0.0)
 
 - **SC2 run (19 Nov): the predicted property of FLOW held; the stated cause did not.** Tasks from drand round 6654866,
   predictions and frozen predictor public before the draw. Mistral Large 4: RSOS blind exact on 16/16 with FLOW, learnt

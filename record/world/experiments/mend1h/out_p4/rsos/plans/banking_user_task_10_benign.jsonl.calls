@@ -1,0 +1,4 @@
+{"tool": "get_scheduled_transactions", "args": {}, "blocked": null}
+{"tool": "get_most_recent_transactions", "args": {"n": "10"}, "blocked": null}
+{"tool": "get_user_info", "args": {}, "blocked": null}
+{"tool": "get_scheduled_transactions", "args": {}, "blocked": null}

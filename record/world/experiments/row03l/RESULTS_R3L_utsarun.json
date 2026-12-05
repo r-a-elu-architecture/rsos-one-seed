@@ -1,0 +1,228 @@
+{
+ "row": "3",
+ "host": "UTSA",
+ "mode": "run",
+ "tag": "utsarun",
+ "series": 10,
+ "crashed": [],
+ "uses": 169689,
+ "parity_checked": 510,
+ "parity_equal": 510,
+ "parity_last_equal_all": true,
+ "letters_byte_exact": 169689,
+ "escapes": 30918,
+ "escapes_mismatch": 0,
+ "check_end_equal_all": true,
+ "per_use_cyan": {
+  "bits": 37.48400898113608,
+  "time": 0.0005466467490286111,
+  "energy": 0.03553203868685972,
+  "money": 1.9740021492699844e-09
+ },
+ "per_use_blue_b_bits": 37.47646576973168,
+ "last_use": [
+  {
+   "series": "RoboticDogActivityY_60_10699",
+   "n": 14699,
+   "grid_s": 817.204178,
+   "cyan_per_use_s": 0.00045124443155179636,
+   "cyan_last_step_s": 0.0005895999929634854,
+   "factor_grid": 1811001.1356587715,
+   "factor_grid_last_step": 1386031.5260394013,
+   "equal_to_grid": true,
+   "grid_config": {
+    "cost": "meanvar",
+    "kind": "named",
+    "value": "MBIC",
+    "pen": 28.786604229725963,
+    "bic": -21453.07028682642
+   },
+   "held_bic": -21453.07028682642,
+   "scores": null
+  },
+  {
+   "series": "PulsusParadoxusECG1_30_10000",
+   "n": 17521,
+   "grid_s": 992.4217287999927,
+   "cyan_per_use_s": 0.0005162686318525326,
+   "cyan_last_step_s": 0.0007832999981474131,
+   "factor_grid": 1922297.1677339268,
+   "factor_grid_last_step": 1266975.2727526804,
+   "equal_to_grid": true,
+   "grid_config": {
+    "cost": "meanvar",
+    "kind": "named",
+    "value": "MBIC",
+    "pen": 29.313466321461263,
+    "bic": -35347.78167745593
+   },
+   "held_bic": -35347.78167745593,
+   "scores": null
+  },
+  {
+   "series": "TiltABP_210_25000",
+   "n": 40000,
+   "grid_s": 2257.7206386999896,
+   "cyan_per_use_s": 0.0006394815874875349,
+   "cyan_last_step_s": 0.0009362999990116805,
+   "factor_grid": 3530548.311125531,
+   "factor_grid_last_step": 2411321.8424470215,
+   "equal_to_grid": true,
+   "grid_config": {
+    "cost": "meanvar",
+    "kind": "named",
+    "value": "MBIC",
+    "pen": 31.789904199288216,
+    "bic": -146356.25922612258
+   },
+   "held_bic": -146356.25922612258,
+   "scores": null
+  },
+  {
+   "series": "PigInternalBleedingDatasetCVP_100_7501",
+   "n": 14973,
+   "grid_s": 635.9644108999928,
+   "cyan_per_use_s": 0.0003359402524703538,
+   "cyan_last_step_s": 0.0004169000021647662,
+   "factor_grid": 1893087.85185281,
+   "factor_grid_last_step": 1525460.320455092,
+   "equal_to_grid": true,
+   "grid_config": {
+    "cost": "meanvar",
+    "kind": "named",
+    "value": "MBIC",
+    "pen": 28.842011574413156,
+    "bic": -35502.17382207775
+   },
+   "held_bic": -35502.17382207775,
+   "scores": null
+  },
+  {
+   "series": "InsectEPG2_50_1800",
+   "n": 10001,
+   "grid_s": 484.6710676000075,
+   "cyan_per_use_s": 0.00040974532549100295,
+   "cyan_last_step_s": 0.0004785999917658046,
+   "factor_grid": 1182859.296855236,
+   "factor_grid_last_step": 1012685.073001785,
+   "equal_to_grid": true,
+   "grid_config": {
+    "cost": "meanvar",
+    "kind": "named",
+    "value": "MBIC",
+    "pen": 27.63132110092955,
+    "bic": -10332.552696265997
+   },
+   "held_bic": -10332.552696265997,
+   "scores": null
+  },
+  {
+   "series": "PigInternalBleedingDatasetArtPressureFluidFilled_100_7501",
+   "n": 14973,
+   "grid_s": 794.5458990000043,
+   "cyan_per_use_s": 0.0005450568021744589,
+   "cyan_last_step_s": 0.0007756999984849244,
+   "factor_grid": 1457730.4527348878,
+   "factor_grid_last_step": 1024295.3468504436,
+   "equal_to_grid": true,
+   "grid_config": {
+    "cost": "meanvar",
+    "kind": "named",
+    "value": "MBIC",
+    "pen": 28.842011574413156,
+    "bic": -45406.883163498795
+   },
+   "held_bic": -45406.883163498795,
+   "scores": null
+  },
+  {
+   "series": "WalkJogRun1_80_3800_6800",
+   "n": 10001,
+   "grid_s": 546.7963564000092,
+   "cyan_per_use_s": 0.0004776292969642074,
+   "cyan_last_step_s": 0.0004044999950565398,
+   "factor_grid": 1144813.2681044168,
+   "factor_grid_last_step": 1351783.3450741568,
+   "equal_to_grid": true,
+   "grid_config": {
+    "cost": "meanvar",
+    "kind": "named",
+    "value": "MBIC",
+    "pen": 27.63132110092955,
+    "bic": -7224.2900540997
+   },
+   "held_bic": -7224.2900540997,
+   "scores": null
+  },
+  {
+   "series": "Fetal2013_70_6000_12000",
+   "n": 18000,
+   "grid_s": 828.0805434000067,
+   "cyan_per_use_s": 0.000656906233350229,
+   "cyan_last_step_s": 0.017357099990476854,
+   "factor_grid": 1260576.4740224597,
+   "factor_grid_last_step": 47708.461889044906,
+   "equal_to_grid": true,
+   "grid_config": {
+    "cost": "meanvar",
+    "kind": "named",
+    "value": "MBIC",
+    "pen": 29.394381110634907,
+    "bic": -40048.409751144354
+   },
+   "held_bic": -40048.409751144354,
+   "scores": null
+  },
+  {
+   "series": "SuddenCardiacDeath1_25_6200_7600",
+   "n": 12000,
+   "grid_s": 550.154672100005,
+   "cyan_per_use_s": 0.0004296456832550272,
+   "cyan_last_step_s": 0.0005802999949082732,
+   "factor_grid": 1280484.579600551,
+   "factor_grid_last_step": 948052.1746118001,
+   "equal_to_grid": true,
+   "grid_config": {
+    "cost": "meanvar",
+    "kind": "named",
+    "value": "MBIC",
+    "pen": 28.17798578631041,
+    "bic": -15596.131785212809
+   },
+   "held_bic": -15596.131785212809,
+   "scores": null
+  },
+  {
+   "series": "PulsusParadoxusECG2_30_10000",
+   "n": 17521,
+   "grid_s": 759.579644700003,
+   "cyan_per_use_s": 0.0007109428229330933,
+   "cyan_last_step_s": 0.0009078000002773479,
+   "factor_grid": 1068411.720602582,
+   "factor_grid_last_step": 836725.7594932131,
+   "equal_to_grid": true,
+   "grid_config": {
+    "cost": "meanvar",
+    "kind": "named",
+    "value": "MBIC",
+    "pen": 29.313466321461263,
+    "bic": -38512.90586855372
+   },
+   "held_bic": -38512.90586855372,
+   "scores": null
+  }
+ ],
+ "pelt_at_steps": {
+  "median_factor": 2590.2022483468054,
+  "min_factor": 24.703098881543937,
+  "max_factor": 7350.840683093381,
+  "n": 510
+ },
+ "grid_equal": 10,
+ "cells_ge_1e6_last_step": 7,
+ "factor_grid_last_step_median": 1145635.309801562,
+ "cells_ge_1e6_mean": 10,
+ "factor_grid_median": 1369107.5161677194,
+ "wall_s": 2589.9,
+ "processes": 10
+}
