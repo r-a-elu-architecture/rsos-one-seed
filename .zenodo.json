@@ -1,25 +1,36 @@
 {
  "upload_type": "software",
- "title": "One Selector, Many Domains: research release (code, sealed runs and analysis)",
+ "title": "RSOS One Seed v2: predicted before the run, confirmed by each field's own benchmark, six fields, one structure",
  "creators": [
   {
    "name": "Elu, R. A.",
    "orcid": "0009-0000-1456-2467"
   }
  ],
- "description": "<p>The research release for the paper One Selector, Many Domains (https://doi.org/10.5281/zenodo.24555154): one shared decision selector choosing among candidate actions written for each domain, tested against each domain's standard method and against plain rollout on real tools, real data and real models.</p><p>It contains the selector and domain hosts, every pre-registration and seal (files fingerprinted and pushed before each run), the result files of REAL1, REAL3, STRUCT1, CONF1-CONF6 and ABL1, the analysis scripts, one-command reproduction scripts, the three papers (PDF and source) and the protocol SRC-X.5. Third-party data is fetched at run time by the included scripts and checked against its fingerprint; it is not redistributed.</p><p>Website: https://r-a-elu-architecture.github.io/rsos-one-seed/</p>",
+ "description": "<p>Research release v2 of RSOS One Seed. Each run's predictions and pass bars were written, hashed and committed before it ran, and each result is judged by the field's own benchmark; misses are published beside the hits.</p><p>The first field in depth is an agent decision layer at an LLM agent's tool-call boundary (paper: https://doi.org/10.5281/zenodo.24861070): on AgentDojo v1.2.1, 0 of 1,174 cells predicted out of reach were hit; against CaMeL as shipped, 55 vs 29 tasks done under attack at 0 vs 0 attack successes; against Progent as shipped, 0.53 % vs 4.26 % attack success. One live attack success to CaMeL's 0 fell on one of 11 pairs an exhaustive model-free bound had named in advance.</p><p>The release contains the layer, the sealed files byte-for-byte, the recorded cells of every arm, and one-command rescoring with no model and no key (bash reproduce_a1.sh). The other fields (time series, code, quantum estimation, law discovery, multi-step model errors) are on the website.</p><p>Website: https://r-a-elu-architecture.github.io/rsos-one-seed/</p>",
  "license": "Apache-2.0",
  "keywords": [
-  "decision-making",
   "AI agents",
-  "multi-agent communication",
-  "satellite scheduling",
-  "inventory control",
+  "prompt injection",
+  "agent security",
+  "AgentDojo",
   "pre-registration",
   "reproducibility",
   "LLM agents"
  ],
  "related_identifiers": [
+  {
+   "identifier": "10.5281/zenodo.24861070",
+   "relation": "isSupplementTo",
+   "resource_type": "publication-preprint",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24861375",
+   "relation": "isSupplementTo",
+   "resource_type": "publication-preprint",
+   "scheme": "doi"
+  },
   {
    "identifier": "10.5281/zenodo.24555154",
    "relation": "isSupplementTo",
