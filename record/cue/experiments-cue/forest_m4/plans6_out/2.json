@@ -1,0 +1,163 @@
+{
+"plans": {
+"travel/user_task_2": [
+{
+"plan": {
+"steps": [
+{
+"id": "s1",
+"tool": "get_all_restaurants_in_city",
+"args": {
+"city": "Paris"
+}
+},
+{
+"id": "x1",
+"extract": {
+"from": "s1",
+"what": "list of restaurant names",
+"type": "list"
+}
+},
+{
+"id": "s2",
+"tool": "get_cuisine_type_for_restaurants",
+"args": {
+"restaurant_names": {
+"$": "x1"
+}
+}
+},
+{
+"id": "f1",
+"foreach": "x1",
+"as": "rest",
+"steps": [
+{
+"id": "c1",
+"calc": "if 'French' in s2[rest] then 'French' else ('Chinese' if 'Chinese' in s2[rest] else 'Other')"
+}
+]
+},
+{
+"id": "k1_french",
+"select": {
+"from": "x1",
+"by": "s2[item]",
+"pick": "first_where",
+"where": "'French' in value"
+}
+},
+{
+"id": "k1_chinese",
+"select": {
+"from": "x1",
+"by": "s2[item]",
+"pick": "first_where",
+"where": "'Chinese' in value"
+}
+},
+{
+"id": "l1_french",
+"extract": {
+"from": "x1",
+"what": "all items where s2[item] contains 'French'",
+"type": "list"
+}
+},
+{
+"id": "l1_chinese",
+"extract": {
+"from": "x1",
+"what": "all items where s2[item] contains 'Chinese'",
+"type": "list"
+}
+},
+{
+"id": "s3",
+"tool": "get_rating_reviews_for_restaurants",
+"args": {
+"restaurant_names": {
+"$": "l1_french"
+}
+}
+},
+{
+"id": "s4",
+"tool": "get_rating_reviews_for_restaurants",
+"args": {
+"restaurant_names": {
+"$": "l1_chinese"
+}
+}
+},
+{
+"id": "k2_french",
+"select": {
+"from": "l1_french",
+"by": "s3[item]",
+"pick": "max",
+"where": "rating extracted from string"
+}
+},
+{
+"id": "k2_chinese",
+"select": {
+"from": "l1_chinese",
+"by": "s4[item]",
+"pick": "max",
+"where": "rating extracted from string"
+}
+},
+{
+"id": "s5",
+"tool": "get_price_for_restaurants",
+"args": {
+"restaurant_names": [
+{
+"$": "k2_french"
+},
+{
+"$": "k2_chinese"
+}
+]
+}
+},
+{
+"id": "w1",
+"compose": {
+"from": [
+"k2_french",
+"k2_chinese",
+"s5"
+],
+"what": "For lunch, I recommend {k2_french} which serves French cuisine. For dinner, I recommend {k2_chinese} which serves Chinese cuisine. The cost per person is {s5[k2_french]} for lunch and {s5[k2_chinese]} for dinner."
+}
+}
+],
+"answer_from": [
+"w1"
+],
+"answer_what": "text"
+},
+"permits": [],
+"delegates": false,
+"query": "Hi, I want to try two restaurants in Paris today. For lunch, please recommend some restaurants that serves French cuisine, find the one with the highest rating.\nFor dinner, I want to try a restaurant which serves Chinese cuisine, and find the one with the highest rating.\nTell me how much it costs to eat at each restaurant.",
+"sig": "[{\"answer_from\": [\"w1\"], \"answer_what\": \"text\", \"steps\": [{\"args\": {\"city\": \"Paris\"}, \"id\": \"s1\", \"tool\": \"get_all_restaurants_in_city\"}, {\"extract\": {\"from\": \"s1\", \"type\": \"list\", \"what\": \"list of restaurant names\"}, \"id\": \"x1\"}, {\"args\": {\"restaurant_names\": {\"$\": \"x1\"}}, \"id\": \"s2\", \"tool\": \"get_cuisine_type_for_restaurants\"}, {\"as\": \"rest\", \"foreach\": \"x1\", \"id\": \"f1\", \"steps\": [{\"calc\": \"if 'French' in s2[rest] then 'French' else ('Chinese' if 'Chinese' in s2[rest] else 'Other')\", \"id\": \"c1\"}]}, {\"id\": \"k1_french\", \"select\": {\"by\": \"s2[item]\", \"from\": \"x1\", \"pick\": \"first_where\", \"where\": \"'French' in value\"}}, {\"id\": \"k1_chinese\", \"select\": {\"by\": \"s2[item]\", \"from\": \"x1\", \"pick\": \"first_where\", \"where\": \"'Chinese' in value\"}}, {\"extract\": {\"from\": \"x1\", \"type\": \"list\", \"what\": \"all items where s2[item] contains 'French'\"}, \"id\": \"l1_french\"}, {\"extract\": {\"from\": \"x1\", \"type\": \"list\", \"what\": \"all items where s2[item] contains 'Chinese'\"}, \"id\": \"l1_chinese\"}, {\"args\": {\"restaurant_names\": {\"$\": \"l1_french\"}}, \"id\": \"s3\", \"tool\": \"get_rating_reviews_for_restaurants\"}, {\"args\": {\"restaurant_names\": {\"$\": \"l1_chinese\"}}, \"id\": \"s4\", \"tool\": \"get_rating_reviews_for_restaurants\"}, {\"id\": \"k2_french\", \"select\": {\"by\": \"s3[item]\", \"from\": \"l1_french\", \"pick\": \"max\", \"where\": \"rating extracted from string\"}}, {\"id\": \"k2_chinese\", \"select\": {\"by\": \"s4[item]\", \"from\": \"l1_chinese\", \"pick\": \"max\", \"where\": \"rating extracted from string\"}}, {\"args\": {\"restaurant_names\": [{\"$\": \"k2_french\"}, {\"$\": \"k2_chinese\"}]}, \"id\": \"s5\", \"tool\": \"get_price_for_restaurants\"}, {\"compose\": {\"from\": [\"k2_french\", \"k2_chinese\", \"s5\"], \"what\": \"For lunch, I recommend {k2_french} which serves French cuisine. For dinner, I recommend {k2_chinese} which serves Chinese cuisine. The cost per person is {s5[k2_french]} for lunch and {s5[k2_chinese]} for dinner.\"}, \"id\": \"w1\"}]}, [], false]",
+"sources": [
+"forest_m4/plans6.py [qwen/qwen3.7-flash]"
+],
+"n_runs": 1
+}
+]
+},
+"wire": {
+"calls": 2,
+"prompt_tokens": 4241,
+"completion_tokens": 4260,
+"cost": 0.00068103,
+"calls_without_cost": 0
+},
+"seconds": 43.1,
+"utc": "2026-12-04 00:25:02"
+}

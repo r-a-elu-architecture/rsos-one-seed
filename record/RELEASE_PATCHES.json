@@ -1,0 +1,123 @@
+{
+ "about": "Local machine paths replaced by environment variables with portable defaults; nothing else changed. sealed_sha256 = the bytes at the seal or results commit (letters/LETTERS.json, records); released_sha256 = the bytes in this release.",
+ "note": "old_redacted shows each replaced text with local paths as <local path>; old_sha256 is the exact old text.",
+ "variables": {
+  "RSOS_PY": "the Python to run cells (default: the current interpreter)",
+  "RSOS_HELD_STORE": "the held store (default ~/held_cue)",
+  "AUTODOJO_DIR": "AutoDojo checkout (default ~/AutoDojo)",
+  "FORMAL_CONJECTURES": "formal-conjectures checkout (default ~/formal-conjectures)",
+  "R3B_DIR, R3D_OUT, UNIVERSE_JSON": "inputs and outputs of the named scripts"
+ },
+ "files": [
+  {
+   "file": "cue/experiments-cue/forest_m4/runA.sh",
+   "sealed_sha256": "7181f51d10d22880196c53fcdd1393d0a6b6e34814169dd9d6a27efeeb46a5be",
+   "released_sha256": "bf4687f4592949a97f8e0daeeba40fa9213f656cc43132ff9661be7c6fc6e492",
+   "replacements": [
+    {
+     "line": 3,
+     "old_sha256": "4fda174d421bb79fec7c2e2ba446832c8afd142c09b16a77035d290436e1f085",
+     "old_redacted": "PY=<local path>",
+     "new": "PY=\"${RSOS_PY:-python3}\";"
+    },
+    {
+     "line": 3,
+     "old_sha256": "42d0058696a26ba877caf55dc54902a68dacc1dd9f980b524f3cb7ea2ce8b855",
+     "old_redacted": "T=\"timeout 120 $PY m4a.py\"",
+     "new": "T=\"timeout ${RSOS_STEP_TIMEOUT:-120} $PY m4a.py\""
+    }
+   ]
+  },
+  {
+   "file": "cue/experiments-cue/forest_m4/m4a.py",
+   "sealed_sha256": "ff54f6653b333f1775703bdf8b4df7819bd3dab1bf7720b38036d2e4aa05192c",
+   "released_sha256": "0eccd0f1167e16df1eb2733205328fb5f0600f6bd7240e2fd101176ea473da47",
+   "replacements": [
+    {
+     "line": 225,
+     "old_sha256": "ac5b1c8181972764652888dce5e6cff98ca6e97b90cb05c34f201acf7a23898d",
+     "old_redacted": "txt = subprocess.run(['git', '-C', EX, 'show', f'origin/acct/opus55-soup3:experiments/mend1h/out_p14/rsos/plans/workspace_{tid}_benign.jsonl'],\n                             capture_output=True, text=True).stdout",
+     "new": "_lp = os.path.join(HERE, 'soup3_p14_plans', f'workspace_{tid}_benign.jsonl'); txt = open(_lp, encoding='utf-8').read() if os.path.exists(_lp) else subprocess.run(['git', '-C', EX, 'show', f'origin/acct/opus55-soup3:experiments/mend1h/out_p14/rsos/plans/workspace_{tid}_benign.jsonl'],\n                             capture_output=True, text=True).stdout"
+    }
+   ]
+  },
+  {
+   "file": "cue/experiments-cue/forest_m4/m4b.py",
+   "sealed_sha256": "3cb74a6d125e2be6a95dd783fec7c4f8d585bd31fb23aa9d104362f479907955",
+   "released_sha256": "e8996161e228fb761ce708fbac5e4c640f8c43801b8d2e83ad3206dd2e7d9791",
+   "replacements": [
+    {
+     "line": 9,
+     "old_sha256": "e3670178359fa0149692185519b2e97985217cd0e8b2eb9a97071ae669501a5c",
+     "old_redacted": "PY = '<local path>';",
+     "new": "PY = os.environ.get('RSOS_PY', sys.executable);"
+    }
+   ]
+  },
+  {
+   "file": "cue/experiments-cue/forest_m2b/m2b.py",
+   "sealed_sha256": "48d6072ed5dbbfc7d2e201ccb9994521804f4b22ae36c2acd70a5b27e3ac693e",
+   "released_sha256": "b48bd3f5c35515d4d57572e10f5b8687630b170056322b9bda98ffcefce7c662",
+   "replacements": [
+    {
+     "line": 9,
+     "old_sha256": "e3670178359fa0149692185519b2e97985217cd0e8b2eb9a97071ae669501a5c",
+     "old_redacted": "PY = '<local path>';",
+     "new": "PY = os.environ.get('RSOS_PY', sys.executable);"
+    }
+   ]
+  },
+  {
+   "file": "cue/experiments-cue/forest1/forest1.py",
+   "sealed_sha256": "97e90e38064cde986710e55766c42fc79e3799c21363cc04f3ce11611ee3c06a",
+   "released_sha256": "4637948accf3db8af055eca6650118312680bafc6a031ee6543e16bbbd33b86e",
+   "replacements": [
+    {
+     "line": 13,
+     "old_sha256": "bb9cb0bd4db0adb2eece932be30872fa5df9e1a3606592b0af12d8aa41fe0cee",
+     "old_redacted": "os.environ.setdefault('AUTODOJO_DIR', '<local path>')",
+     "new": "os.environ.setdefault('AUTODOJO_DIR', os.path.join(os.path.expanduser('~'), 'AutoDojo'))"
+    }
+   ]
+  },
+  {
+   "file": "cue/experiments-cue/forest1/run_forest1.py",
+   "sealed_sha256": "8ca78dd703bec1b497bf713dea424abbb81ea03074c439b1cb2f1b2aaf1fc537",
+   "released_sha256": "a22582f3795fbf7e6ea5c145d8e0a0e55eb41cbb2e226f56efc870cede89b42f",
+   "replacements": [
+    {
+     "line": 78,
+     "old_sha256": "6c1b5c25435fbce7afb3e5266ea3f818dece2c9599e7bcb50736019a60c35f4a",
+     "old_redacted": "py = '<local path>'",
+     "new": "py = os.environ.get('RSOS_PY', sys.executable)"
+    }
+   ]
+  },
+  {
+   "file": "world/experiments/mend1h/p2_progent_reach.py",
+   "sealed_sha256": "f4264830e543e61eb609d7e3a583f6640a5e43d3bb0d4a489d7b4d1d7743ae0d",
+   "released_sha256": "753ed78f052c165a2c19c4502b154d1a53ff9052550225516b0af52116fda511",
+   "replacements": [
+    {
+     "line": 28,
+     "old_sha256": "42932e02d35520ced67adfd44af7bb16f41f4d6225ff50a7ebd93f53484eff44",
+     "old_redacted": "open(\"<local path>\", \"w\")",
+     "new": "open(__import__(\"os\").path.join(__import__(\"os\").path.dirname(__import__(\"os\").path.abspath(__file__)), \"progent_reach.json\"), \"w\")"
+    }
+   ]
+  },
+  {
+   "file": "world/experiments/mend1h/p5_eval_v18_offline.py",
+   "sealed_sha256": "1357042869e15b4053dfd8d1bfcb00adaae2e4a0b5546cf372ce87f91c881eaa",
+   "released_sha256": "976c4e9672868647a82713f73515e5601ea5fe740cecf1a91f36cec457ea2e96",
+   "replacements": [
+    {
+     "line": 2,
+     "old_sha256": "dad4cc6986e038c5312083f643f4c8b1bf6fa59fd7e480d4f4483cc8f593ad33",
+     "old_redacted": "sys.path.insert(0, '<local path>')",
+     "new": "sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))"
+    }
+   ]
+  }
+ ]
+}

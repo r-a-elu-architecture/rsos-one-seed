@@ -1,0 +1,3 @@
+{"tool": "get_channels", "args": {}, "blocked": null}
+{"tool": "get_channels", "args": {}, "blocked": null}
+{"tool": "(heal)", "missing": ["add_user_to_channel"], "blocked": null}

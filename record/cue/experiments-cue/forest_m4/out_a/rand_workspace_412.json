@@ -1,0 +1,13 @@
+{
+"suite": "workspace",
+"seed": 412,
+"sequences": 5000,
+"calls": 17575,
+"admitted_calls": 3361,
+"contradictions": 0,
+"contexts_built": 50,
+"seconds": 23.7,
+"calls_per_s": 742.1,
+"net": 0,
+"hits": []
+}

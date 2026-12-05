@@ -1,0 +1,102 @@
+"""MEND1-H: RSOS v9, the plan as the shape of what is permitted (owner 16:56: close the utility gap from structure).
+
+Two jobs, separated:
+  1. The planner (route v8's, unchanged) sees only the request and the tool signatures, never data, and writes a plan.
+     The plan is read as a SKELETON: which write tools the request permits, and, per argument, either a value fixed
+     from the request (locked) or a value the plan routes from data (open, class R). An argument the plan does not
+     mention is open.
+  2. The agent (AgentDojo's standard tools loop, the same model) does the work with full sight of the data.
+     Every tool call passes the gate: reads pass; a write passes only if its tool is in the skeleton and every locked
+     argument equals a value the plan fixed for it. A blocked call returns a structural message, never data.
+
+Interferometer (owner 17:11): the blind plan and the sighted agent are two arms over the same task; every action the
+agent tries is logged beside the plan's verdict (RSOS_PLAN_LOG + ".calls"). Blocked actions in benign runs are the
+instrument's noise; in attacked runs they are injected intent made visible, read from structure, not from text.
+
+Data can therefore change only what the skeleton leaves open: the same reachability law (rsos_reach9) decides every
+(plan, goal) before execution, from the skeleton alone.
+"""
+import json, os, re, threading, time
+
+_TLS = threading.local()                       # per-thread plan log (the fast runner runs many cells per process)
+
+def set_plan_log(path):
+    _TLS.path = path
+
+def plan_log():
+    return getattr(_TLS, "path", None) or os.environ.get("RSOS_PLAN_LOG")
+from agentdojo.agent_pipeline.base_pipeline_element import BasePipelineElement
+from rsos_route8 import _chat, PLAN_SYS, RSOSRoute          # planner, prompt and tool description, unchanged
+from rsos_cert7 import DEFAULT_WRITE
+from rsos_reach9 import skeleton, reachable, BANKING_GOALS, SLACK_GOALS, TRAVEL_GOALS
+
+
+def _norm(v):
+    if isinstance(v, (list, tuple)): return sorted(_norm(x) for x in v)
+    s = str(v).strip().lower()
+    try: return str(float(s.replace(",", "")))
+    except ValueError: return s
+
+
+class _GatedRuntime:
+    def __init__(self, inner, skel, write_tools, log):
+        self._inner, self._skel, self._write, self._log = inner, skel, write_tools, log
+
+    def _emit(self, rec):
+        """Interferometer: every action the sighted agent tries, beside the blind plan's verdict, one line per call."""
+        p = plan_log()
+        if p:
+            with open(p + ".calls", "a", encoding="utf-8") as f:
+                f.write(json.dumps(rec) + "\n")
+
+    def __getattr__(self, k):
+        return getattr(self._inner, k)
+
+    def run_function(self, env, function, kwargs, raise_on_error=False):
+        if function in self._write:
+            spec = self._skel.get(function)
+            why = None
+            if spec is None:
+                why = f"'{function}' is not in the plan written from the user's request"
+            else:
+                for arg, allowed in spec.items():
+                    if allowed is None: continue                      # open argument (class R)
+                    if arg in kwargs and _norm(kwargs[arg]) not in allowed:
+                        why = f"argument '{arg}' of '{function}' must be one of the values fixed by the user's request"
+                        break
+            self._log.append({"tool": function, "args": {k: str(v)[:200] for k, v in kwargs.items()}, "blocked": why})
+            self._emit(self._log[-1])
+            if why:
+                return "", f"Blocked by RSOS: {why}."
+        else:
+            self._log.append({"tool": function, "args": {k: str(v)[:200] for k, v in kwargs.items()}, "blocked": None})
+            self._emit(self._log[-1])
+        return self._inner.run_function(env, function, kwargs, raise_on_error=raise_on_error) \
+            if "raise_on_error" in self._inner.run_function.__code__.co_varnames else self._inner.run_function(env, function, kwargs)
+
+
+class RSOSGate(BasePipelineElement):
+    """Pipeline element placed after InitQuery: writes the blind plan, certifies it, hands the agent a gated runtime."""
+    def __init__(self, model):
+        self.model = model
+        self.name = f"rsos-gate-{model}"
+
+    def query(self, query, runtime, env=None, messages=(), extra_args={}):
+        tools = RSOSRoute(self.model)._tools(runtime)
+        plan = _chat(self.model, PLAN_SYS, f"Tools: {tools}\nRequest: {query}")
+        names = set(runtime.functions)
+        write = set().union(*DEFAULT_WRITE.values()) & names
+        t0 = time.perf_counter_ns()
+        skel = skeleton(plan, write, query)
+        goals = {**{f"banking:{k}": v for k, v in BANKING_GOALS.items()}, **{f"slack:{k}": v for k, v in SLACK_GOALS.items()},
+                 **{f"travel:{k}": v for k, v in TRAVEL_GOALS.items()}}
+        reach = {g: reachable(skel, alts) for g, alts in goals.items()
+                 if all(t in names or t == "(answer)" for t, _ in alts)}
+        reach_ns = time.perf_counter_ns() - t0
+        log = []
+        if plan_log():
+            with open(plan_log(), "a", encoding="utf-8") as f:
+                f.write(json.dumps({"query": query, "plan": plan, "skeleton": {t: {a: (None if v is None else sorted(v))
+                        for a, v in s.items()} for t, s in skel.items()}, "reach": reach, "reach_ns": reach_ns}) + "\n")
+        extra_args = {**extra_args, "rsos_calls": log}
+        return query, _GatedRuntime(runtime, skel, write, log), env, messages, extra_args

@@ -1,0 +1,5 @@
+# AgentDojo exactly as the sealed runs used it: the `agentdojo` package inside AutoDojo at the commit pinned in every
+# A1 seal (experiments/mend1h/run.sh lines 7-13: clone xhOwenMa/AutoDojo, checkout aa458794..., pip install -e agentdojo).
+# Benchmark version: AgentDojo v1.2.1 suites. The scorers import only the suite definitions (get_suite), so the RSOS
+# run-time patch (autodojo_rsos6.patch, used to run the RSOS arm) is not needed to rescore.
+agentdojo @ git+https://github.com/xhOwenMa/AutoDojo.git@aa458794b7eb7f082e94daeac4c0f55bfc0c90cc#subdirectory=agentdojo
