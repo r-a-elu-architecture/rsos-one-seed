@@ -7,7 +7,7 @@
 
 Every miss is published beside the hits; the six fields, with what did not hold in each, are on the site.
 
-**Paper (A1):** [doi:10.5281/zenodo.24861070](https://doi.org/10.5281/zenodo.24861070) · **This release (v2.0.0):** [doi:10.5281/zenodo.24860208](https://doi.org/10.5281/zenodo.24860208) · **Site:** https://r-a-elu-architecture.github.io/rsos-one-seed/
+**Paper (A1):** [doi:10.5281/zenodo.24861070](https://doi.org/10.5281/zenodo.24861070) · **Note (time series):** [doi:10.5281/zenodo.24901827](https://doi.org/10.5281/zenodo.24901827) · **This release (v2.0.0):** [doi:10.5281/zenodo.24860208](https://doi.org/10.5281/zenodo.24860208) · **Site:** https://r-a-elu-architecture.github.io/rsos-one-seed/
 
 The first field in depth: an agent decision layer that says, before the agent acts, which attacks cannot land.
 
@@ -61,7 +61,7 @@ setup; **L3** you try to break it and cannot; **L4** you find a gap, and we pin 
 
 `record/` holds every file the launch results read and wrote (4,981 files, each with its SHA-256 in `record/SHA256SUMS`;
 the branch and commit each came from in `record/KIT_SOURCES.json`). The other fields follow one by one, each with its own
-short paper, sealed files and record (time series Sun 6 Dec, code Mon 7, the one-file run Tue 8, quantum estimation Thu 10,
+short paper, sealed files and record (time series: [`paper/NOTE_SERIES_06DEC.pdf`](paper/NOTE_SERIES_06DEC.pdf), doi:10.5281/zenodo.24901827; code Mon 7, the one-file run Tue 8, quantum estimation Thu 10,
 law discovery and model errors Fri 11), then one consolidated paper on Mon 14 Dec.
 
 ## Claim ids: RSOS-W and RSOS-Q

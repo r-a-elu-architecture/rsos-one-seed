@@ -1,6 +1,6 @@
 # SRC-X.5 v1.6 addendum: seal anchors on Bitcoin, the launch records, and what a seal anchor proves
 
-**R. A. Elu** (ORCID 0009-0000-1456-2467) · Protocol note, version 1.0 (draft) · 5 December 2026 · DOI: [to be assigned] ·
+**R. A. Elu** (ORCID 0009-0000-1456-2467) · Protocol note, version 1.0 · 5 December 2026 · DOI: [10.5281/zenodo.24861375](https://doi.org/10.5281/zenodo.24861375) ·
 Text: CC BY 4.0; code: Apache 2.0
 
 Addendum to *SRC-X.5: an open record of sealed claims, verified at the source* (doi:10.5281/zenodo.24555259). Reference
@@ -10,7 +10,7 @@ implementation: [srcx5](https://github.com/r-a-elu-architecture/srcx5) v1.6.0.
 Version 1.6 of SRC-X.5 stamps every log head on Bitcoin through OpenTimestamps. It also lets a record carry its seal
 file's own timestamp proof (`seal.anchor`), checkable offline and against a public block explorer. We applied v1.6 to
 the sealed runs behind the RSOS launch results: 44 records, one per sealed run, for 23 claims. 21 records carry a seal
-anchor, and 13 pass offline verification today; the other 31 lack only the run's start time, which those runs did not
+anchor, and 14 pass offline verification today (13 of them admitted to the public log on 5 Dec 2026; the fourteenth, a scope correction, waits for its parent's record); the other 30 lack only the run's start time, which those runs did not
 record. Measuring the anchors against the runs shows what a seal anchor proves and what it does not: the Bitcoin
 confirmation came after the run, so the anchor bounds when the seal existed, not that it existed on Bitcoin before the
 run. We state that limit and propose a rule that closes it.
@@ -40,8 +40,8 @@ run. We state that limit and propose a rule that closes it.
 |---|---|
 | Sealed runs (records) | 44, for 23 claims (RSOS-W 12, RSOS-Q 10, RSOS-Q/M-001), 2 scope corrections included |
 | With `seal.anchor` | 21 (all from the RSOS-W register; the RSOS-Q seals carry no OpenTimestamps proof) |
-| Pass `srcx5 verify` offline | 13, including every record behind the agent decision layer's results (A1) |
-| Need `run.started_at` | 31: the run recorded no start time, no wall time and no timestamp in its outputs; the field is not estimated |
+| Pass `srcx5 verify` offline | 14: every record behind the agent decision layer's results (A1), and the time-series run (RSOS-W/C-009, its start derived from the run's recorded wall time) |
+| Need `run.started_at` | 30: the run recorded no start time, no wall time and no timestamp in its outputs; the field is not estimated |
 
 How the start time was taken is written in each record (`run.started_at_meaning`):
 - **Recorded by the run:** a start line or a wave-0 timestamp the run wrote itself.
