@@ -1,0 +1,9 @@
+{
+ "series": "SuddenCardiacDeath1_25_6200_7600",
+ "n": 12000,
+ "cps_equal": true,
+ "letters_equal": true,
+ "sealed_letters": 12000,
+ "replay_letters": 12000,
+ "seconds": 7.3
+}

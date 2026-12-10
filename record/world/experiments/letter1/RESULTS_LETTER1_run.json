@@ -1,0 +1,30 @@
+{
+ "tag": "run",
+ "wall_s": 98.6,
+ "hosts": {
+  "p9": {
+   "compared": 389,
+   "equal": 389,
+   "differ": 0,
+   "net": 0
+  },
+  "p14": {
+   "compared": 240,
+   "equal": 240,
+   "differ": 0,
+   "imm_added": 0,
+   "net": 0
+  },
+  "code": {
+   "compared": 8,
+   "equal": 8,
+   "manifest_ok": true
+  },
+  "series": {
+   "compared": 10,
+   "equal": 10
+  }
+ },
+ "all_equal": true,
+ "crashed": []
+}
