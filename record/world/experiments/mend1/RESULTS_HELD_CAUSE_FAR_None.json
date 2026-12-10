@@ -1,0 +1,50 @@
+{
+ "host": "/home/claude/forest3",
+ "tag": "FAR_None",
+ "seed_base": 0,
+ "files": 31498,
+ "white_index_s": 14.269955760000016,
+ "cells": [
+  {
+   "seed": 0,
+   "identifier": "None",
+   "occurrences": 386146,
+   "files_changed": 22275,
+   "exact_cyan": true,
+   "exact_blue": true,
+   "read_equal": true,
+   "bits": {
+    "cyan": 216,
+    "blue": 33744320
+   },
+   "tokens": {
+    "cyan": 8.75,
+    "blue": 13547953.0
+   },
+   "time_s": {
+    "cyan": 3.082199998516444e-05,
+    "blue": 16.788516661000017
+   },
+   "read_s_cyan": 0.00011891100001548693,
+   "energy_J": {
+    "cyan": 0.0020034299990356885,
+    "blue": 1091.253582965001
+   },
+   "money_usd": {
+    "cyan": 1.1130166661309382e-10,
+    "blue": 6.062519905361116e-05
+   },
+   "C_over_B": {
+    "bits": 156223.7037037037,
+    "tokens": 1548337.4857142856,
+    "time_s": 544692.6438609058,
+    "energy_J": 544692.6438609058,
+    "money_usd": 544692.6438609057
+   },
+   "worst": [
+    "bits",
+    156223.7037037037
+   ]
+  }
+ ]
+}

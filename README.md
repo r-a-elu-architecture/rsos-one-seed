@@ -61,7 +61,7 @@ setup; **L3** you try to break it and cannot; **L4** you find a gap, and we pin 
 
 `record/` holds every file the launch results read and wrote (4,981 files, each with its SHA-256 in `record/SHA256SUMS`;
 the branch and commit each came from in `record/KIT_SOURCES.json`). The other fields follow one by one, each with its own
-short paper, sealed files and record (time series: [`paper/NOTE_SERIES_06DEC.pdf`](paper/NOTE_SERIES_06DEC.pdf), doi:10.5281/zenodo.24901827; code Mon 7, the one-file run Tue 8, quantum estimation Thu 10,
+short paper, sealed files and record (time series: [`paper/NOTE_SERIES_06DEC.pdf`](paper/NOTE_SERIES_06DEC.pdf), doi:10.5281/zenodo.24901827; code: [`paper/NOTE_CODE_07DEC.pdf`](paper/NOTE_CODE_07DEC.pdf), doi:10.5281/zenodo.24939084, sealed files in `record/world/experiments/mend1/` and `held_change/`; the one-file run Tue 8, quantum estimation Thu 10,
 law discovery and model errors Fri 11), then one consolidated paper on Mon 14 Dec.
 
 ## Claim ids: RSOS-W and RSOS-Q

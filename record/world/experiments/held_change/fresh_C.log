@@ -1,0 +1,9 @@
+fresh_C | files 8113 | white index 5.72 s | cells 8 | exact cyan 8 blue 8 read-equal 8
+specific                 occ   2271 files 1235 | bits      3271 tokens     22087 time     13211 | worst bits 3271
+Punctuation              occ   2613 files  216 | bits       915 tokens      8675 time      5064 | worst bits 915
+classes                  occ   3119 files  848 | bits      3570 tokens     17531 time     21826 | worst bits 3570
+backend                  occ   3412 files  387 | bits      2835 tokens     18632 time     22345 | worst bits 2835
+indices                  occ   4226 files  583 | bits      3696 tokens     20217 time     17612 | worst bits 3696
+need                     occ   4727 files 1821 | bits      8608 tokens     38998 time     11568 | worst bits 8608
+instead                  occ   5002 files 1835 | bits      6987 tokens     39681 time     10449 | worst bits 6987
+copy                     occ   9834 files 2035 | bits      9470 tokens     54016 time     18808 | worst bits 9470

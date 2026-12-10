@@ -1,0 +1,50 @@
+{
+ "host": "C:\\Users\\user\\AppData\\Local\\Temp\\soup1_openai",
+ "tag": "s1dev6_T3",
+ "seed_base": 1000,
+ "files": 1840,
+ "white_index_s": 0.7270809999899939,
+ "cells": [
+  {
+   "seed": 1000,
+   "identifier": "used",
+   "occurrences": 1640,
+   "files_changed": 473,
+   "exact_cyan": true,
+   "exact_blue": true,
+   "read_equal": true,
+   "bits": {
+    "cyan": 216,
+    "blue": 250680
+   },
+   "tokens": {
+    "cyan": 8.75,
+    "blue": 115084.5
+   },
+   "time_s": {
+    "cyan": 3.510000533424318e-05,
+    "blue": 2.54435330000706
+   },
+   "read_s_cyan": 0.0007548999856226146,
+   "energy_J": {
+    "cyan": 0.0022815003467258066,
+    "blue": 165.3829645004589
+   },
+   "money_usd": {
+    "cyan": 1.2675001926254482e-10,
+    "blue": 9.187942472247718e-06
+   },
+   "C_over_B": {
+    "bits": 1160.5555555555557,
+    "tokens": 13152.514285714286,
+    "time_s": 72488.68698959476,
+    "energy_J": 72488.68698959476,
+    "money_usd": 72488.68698959476
+   },
+   "worst": [
+    "bits",
+    1160.5555555555557
+   ]
+  }
+ ]
+}

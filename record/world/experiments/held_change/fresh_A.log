@@ -1,0 +1,9 @@
+fresh_A | files 8113 | white index 5.34 s | cells 8 | exact cyan 8 blue 8 read-equal 8
+file                     occ  20201 files 2447 | bits     19562 tokens    117900 time     34649 | worst bits 19562
+will                     occ  20933 files 3235 | bits     25290 tokens    147145 time     24662 | worst time_s 24662
+dtype                    occ  29019 files 1165 | bits     17093 tokens    113457 time     46744 | worst bits 17093
+this                     occ  30514 files 4421 | bits     36875 tokens    205188 time     40674 | worst bits 36875
+raise                    occ  34260 files 3879 | bits     25086 tokens    195559 time     15275 | worst time_s 15275
+type                     occ  38955 files 3419 | bits     33990 tokens    210730 time     27920 | worst time_s 27920
+data                     occ  44018 files 2829 | bits     34551 tokens    217843 time     19300 | worst time_s 19300
+self                     occ 385183 files 4323 | bits    179691 tokens   1354989 time     32288 | worst money_usd 32288

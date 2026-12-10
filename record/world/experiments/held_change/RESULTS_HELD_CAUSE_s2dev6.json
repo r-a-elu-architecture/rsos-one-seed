@@ -1,0 +1,50 @@
+{
+ "host": "F:\\FROM_CLAUDE\\soup2_work\\forest\\tree",
+ "tag": "s2dev6",
+ "seed_base": 1000,
+ "files": 15346,
+ "white_index_s": 23.757655599998543,
+ "cells": [
+  {
+   "seed": 1000,
+   "identifier": "that",
+   "occurrences": 57923,
+   "files_changed": 7440,
+   "exact_cyan": true,
+   "exact_blue": true,
+   "read_equal": true,
+   "bits": {
+    "cyan": 216,
+    "blue": 12606880
+   },
+   "tokens": {
+    "cyan": 8.75,
+    "blue": 3533744.5
+   },
+   "time_s": {
+    "cyan": 4.500002251006663e-05,
+    "blue": 98.13485139998375
+   },
+   "read_s_cyan": 0.00073490000795573,
+   "energy_J": {
+    "cyan": 0.002925001463154331,
+    "blue": 6378.765340998943
+   },
+   "money_usd": {
+    "cyan": 1.6250008128635173e-10,
+    "blue": 0.0003543758522777191
+   },
+   "C_over_B": {
+    "bits": 58365.18518518518,
+    "tokens": 403856.5142857143,
+    "time_s": 2180773.3846806567,
+    "energy_J": 2180773.3846806567,
+    "money_usd": 2180773.3846806567
+   },
+   "worst": [
+    "bits",
+    58365.18518518518
+   ]
+  }
+ ]
+}
