@@ -1,0 +1,9 @@
+fresh_B | files 7404 | white index 7.24 s | cells 8 | exact cyan 8 blue 8 read-equal 8
+path                     occ  20001 files 1797 | bits     16498 tokens     99123 time     37673 | worst bits 16498
+shape                    occ  24437 files 1248 | bits     16216 tokens    105101 time     37524 | worst bits 16216
+this                     occ  27626 files 4040 | bits     33315 tokens    182054 time     57198 | worst bits 33315
+bool                     occ  29336 files 3066 | bits     19582 tokens    130538 time     62154 | worst bits 19582
+class                    occ  32515 files 4694 | bits     27008 tokens    157564 time     78910 | worst bits 27008
+value                    occ  44872 files 3237 | bits     33388 tokens    213263 time     24983 | worst time_s 24983
+name                     occ  54870 files 3365 | bits     38320 tokens    246661 time     66265 | worst bits 38320
+name                     occ  54870 files 3365 | bits     38320 tokens    246661 time     69497 | worst bits 38320

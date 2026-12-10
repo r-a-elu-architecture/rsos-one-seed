@@ -1,0 +1,7 @@
+MEND1X_L | files 21113 | white index 7.48 s | cells 6 | exact cyan 6 blue 6 read-equal 6
+platform_options         occ     20 files   10 | bits        23 tokens       109 time      2070 | worst bits 23
+tracked_caches           occ     21 files    5 | bits        23 tokens        92 time      1384 | worst bits 23
+_async_setup_daikin      occ     23 files    2 | bits        12 tokens        68 time      1768 | worst bits 12
+netdata                  occ     26 files    4 | bits        30 tokens        95 time      4445 | worst bits 30
+mocked_open              occ     74 files   14 | bits        36 tokens       347 time      7290 | worst bits 36
+mock_tv_config_entry     occ     84 files    5 | bits        32 tokens       237 time       203 | worst bits 32

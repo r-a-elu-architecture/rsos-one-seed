@@ -1,0 +1,11 @@
+CAL_STDLIB | files 10976 | white index 7.56 s | cells 10 | exact cyan 10 blue 10 read-equal 10
+objname                  occ     20 files    4 | bits        24 tokens        95 time      2682 | worst bits 24
+enet                     occ     21 files    2 | bits        33 tokens       111 time      3918 | worst bits 33
+U00010736                occ     33 files   11 | bits       310 tokens     14243 time      3619 | worst bits 310
+cursors                  occ     35 files    8 | bits        42 tokens       144 time      2543 | worst bits 42
+Indeed                   occ     42 files   21 | bits       121 tokens       383 time      4278 | worst bits 121
+ByteStream               occ     42 files   12 | bits        47 tokens       187 time      2567 | worst bits 47
+D_sklearn                occ     47 files    1 | bits        19 tokens       142 time      2369 | worst bits 19
+learning_rate_init       occ     48 files    3 | bits        25 tokens       129 time      3587 | worst bits 25
+BaseTTXConverter         occ     51 files   26 | bits        25 tokens       211 time      1703 | worst bits 25
+_support                 occ     54 files    6 | bits        53 tokens       231 time      2868 | worst bits 53
