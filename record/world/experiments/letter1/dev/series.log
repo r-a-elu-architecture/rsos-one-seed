@@ -1,0 +1,2 @@
+WalkJogRun2_80_3800_6800 10001 10001 396
+import+load s 0.4 land s 4.1 cps equal True exact 10001 10001

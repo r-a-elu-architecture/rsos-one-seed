@@ -1,0 +1,9 @@
+{
+ "series": "TiltABP_210_25000",
+ "n": 40000,
+ "cps_equal": true,
+ "letters_equal": true,
+ "sealed_letters": 40000,
+ "replay_letters": 40000,
+ "seconds": 31.3
+}

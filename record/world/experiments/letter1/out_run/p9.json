@@ -1,0 +1,12 @@
+{
+ "host": "p9",
+ "cells": 389,
+ "start": 0,
+ "compared": 389,
+ "equal": 389,
+ "differ": [],
+ "imm_added": 0,
+ "imm_first_cell": null,
+ "net": 0,
+ "seconds": 59.7
+}

@@ -1,0 +1,9 @@
+{
+ "series": "PigInternalBleedingDatasetCVP_100_7501",
+ "n": 14973,
+ "cps_equal": true,
+ "letters_equal": true,
+ "sealed_letters": 14973,
+ "replay_letters": 14973,
+ "seconds": 9.2
+}

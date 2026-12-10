@@ -1,0 +1,9 @@
+{
+ "series": "PulsusParadoxusECG2_30_10000",
+ "n": 17521,
+ "cps_equal": true,
+ "letters_equal": true,
+ "sealed_letters": 17521,
+ "replay_letters": 17521,
+ "seconds": 11.2
+}

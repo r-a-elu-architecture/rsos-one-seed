@@ -1,0 +1,9 @@
+{
+ "series": "InsectEPG2_50_1800",
+ "n": 10001,
+ "cps_equal": true,
+ "letters_equal": true,
+ "sealed_letters": 10001,
+ "replay_letters": 10001,
+ "seconds": 6.3
+}

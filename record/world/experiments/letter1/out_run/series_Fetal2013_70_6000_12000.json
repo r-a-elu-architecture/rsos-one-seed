@@ -1,0 +1,9 @@
+{
+ "series": "Fetal2013_70_6000_12000",
+ "n": 18000,
+ "cps_equal": true,
+ "letters_equal": true,
+ "sealed_letters": 18000,
+ "replay_letters": 18000,
+ "seconds": 10.3
+}

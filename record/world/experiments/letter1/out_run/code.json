@@ -1,0 +1,82 @@
+{
+ "tree": "/usr/lib/python3.14",
+ "version": "Ubuntu (WSL) libpython3.14-minimal 3.14.4-1ubuntu0.2, Python 3.14.4",
+ "manifest_ok": true,
+ "files": 629,
+ "cells": [
+  {
+   "name": "items",
+   "read_file": "http/cookiejar.py",
+   "changed_files": 159,
+   "places_in_read_file": 1,
+   "ref_places_in_read_file": 1,
+   "read_equal": true,
+   "all_equal": true
+  },
+  {
+   "name": "text",
+   "read_file": "mailbox.py",
+   "changed_files": 143,
+   "places_in_read_file": 8,
+   "ref_places_in_read_file": 8,
+   "read_equal": true,
+   "all_equal": true
+  },
+  {
+   "name": "ValueError",
+   "read_file": "_pyrepl/readline.py",
+   "changed_files": 242,
+   "places_in_read_file": 4,
+   "ref_places_in_read_file": 4,
+   "read_equal": true,
+   "all_equal": true
+  },
+  {
+   "name": "ImportError",
+   "read_file": "dbm/gnu.py",
+   "changed_files": 139,
+   "places_in_read_file": 2,
+   "ref_places_in_read_file": 2,
+   "read_equal": true,
+   "all_equal": true
+  },
+  {
+   "name": "flag",
+   "read_file": "zipfile/__init__.py",
+   "changed_files": 81,
+   "places_in_read_file": 9,
+   "ref_places_in_read_file": 9,
+   "read_equal": true,
+   "all_equal": true
+  },
+  {
+   "name": "else",
+   "read_file": "selectors.py",
+   "changed_files": 371,
+   "places_in_read_file": 8,
+   "ref_places_in_read_file": 8,
+   "read_equal": true,
+   "all_equal": true
+  },
+  {
+   "name": "attr",
+   "read_file": "test/libregrtest/runtests.py",
+   "changed_files": 52,
+   "places_in_read_file": 1,
+   "ref_places_in_read_file": 1,
+   "read_equal": true,
+   "all_equal": true
+  },
+  {
+   "name": "mapping",
+   "read_file": "urllib/parse.py",
+   "changed_files": 69,
+   "places_in_read_file": 2,
+   "ref_places_in_read_file": 2,
+   "read_equal": true,
+   "all_equal": true
+  }
+ ],
+ "equal": 8,
+ "seconds": 55.17
+}

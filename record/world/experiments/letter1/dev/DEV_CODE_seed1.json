@@ -1,0 +1,28 @@
+{
+ "tree": "/usr/lib/python3.14",
+ "version": "Ubuntu (WSL) libpython3.14-minimal 3.14.4-1ubuntu0.2, Python 3.14.4",
+ "manifest_ok": true,
+ "files": 629,
+ "cells": [
+  {
+   "name": "cache",
+   "read_file": "fnmatch.py",
+   "changed_files": 62,
+   "places_in_read_file": 1,
+   "ref_places_in_read_file": 1,
+   "read_equal": true,
+   "all_equal": true
+  },
+  {
+   "name": "StreamReader",
+   "read_file": "encodings/cp1140.py",
+   "changed_files": 125,
+   "places_in_read_file": 3,
+   "ref_places_in_read_file": 3,
+   "read_equal": true,
+   "all_equal": true
+  }
+ ],
+ "equal": 2,
+ "seconds": 5.44
+}
