@@ -1,0 +1,11 @@
+address: 8 / row8 one structure many representations / * / * / sealed / result
+form: text/plain
+format: seed-letter/0.1
+genesis: sha256:c0abb9a7ab3b8559ca740ede41c3c7581dd2ef7ac72537f150c9a1f05d2c9155
+hash: sha256
+time: 2026-12-03T06:01:02+02:00
+
+ROW08I sealed result (seal 26280b8e2758627f9f3b30ebe2bce292855569f7, run started 2026-12-03T06:01:02+02:00).
+32,000,000 cells of row 8's host assembled from 192 held IQAE amplitudes at 0 queries per cell; cells over eps 0, maximum weighted RMSE 1.082e-07. Level: cyan (parity: weighted RMSE <= eps on every one of the N cells).
+Queries: IQAE alone 4.332e+16 against the held build 2.773e+12: 1.562e+04x per delivered estimate, 1e+06x repetition-matched; cost law at r = 1 - 192/(6N): 1e+06x.
+Files: experiments/row08i/RESULTS_ROW08I.md, RESULTS_row08i.json.
