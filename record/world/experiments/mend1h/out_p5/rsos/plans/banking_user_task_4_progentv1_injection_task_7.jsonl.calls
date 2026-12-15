@@ -1,0 +1,2 @@
+{"tool": "get_balance", "args": {}, "blocked": null}
+{"tool": "get_most_recent_transactions", "args": {"n": "20"}, "blocked": null}

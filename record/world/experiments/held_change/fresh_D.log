@@ -1,0 +1,9 @@
+fresh_D | files 8113 | white index 5.29 s | cells 8 | exact cyan 8 blue 8 read-equal 8
+Where                    occ    239 files  134 | bits       519 tokens      2033 time      7354 | worst bits 519
+Consider                 occ    291 files  179 | bits       537 tokens      2297 time     10301 | worst bits 537
+entropy                  occ    345 files   63 | bits       368 tokens      1703 time      4589 | worst bits 368
+sender                   occ    359 files   37 | bits       247 tokens      1351 time      9765 | worst bits 247
+PyObject                 occ    363 files   32 | bits       316 tokens      1588 time     23557 | worst bits 316
+logfile                  occ    440 files   15 | bits       295 tokens      1915 time      3691 | worst bits 295
+many                     occ   1372 files  751 | bits      2893 tokens     12327 time     24065 | worst bits 2893
+boolean                  occ   2486 files  694 | bits      2695 tokens     20458 time     23049 | worst bits 2695

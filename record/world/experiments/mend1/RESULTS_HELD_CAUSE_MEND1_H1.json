@@ -1,0 +1,173 @@
+{
+ "host": "/home/claude/rh",
+ "tag": "MEND1_H1",
+ "seed_base": 3158194018,
+ "files": 27,
+ "white_index_s": 0.049637597000000255,
+ "cells": [
+  {
+   "seed": 3158194018,
+   "identifier": "leanprover",
+   "occurrences": 231,
+   "files_changed": 11,
+   "exact_cyan": true,
+   "exact_blue": true,
+   "read_equal": true,
+   "bits": {
+    "cyan": 312,
+    "blue": 49600
+   },
+   "tokens": {
+    "cyan": 11.75,
+    "blue": 19479.5
+   },
+   "time_s": {
+    "cyan": 1.621200000556655e-05,
+    "blue": 0.02585832799999821
+   },
+   "read_s_cyan": 5.8271999989756296e-05,
+   "energy_J": {
+    "cyan": 0.0010537800003618258,
+    "blue": 1.6807913199998836
+   },
+   "money_usd": {
+    "cyan": 5.854333335343478e-11,
+    "blue": 9.33772955555491e-08
+   },
+   "C_over_B": {
+    "bits": 158.97435897435898,
+    "tokens": 1657.8297872340424,
+    "time_s": 1595.0115958006104,
+    "energy_J": 1595.0115958006104,
+    "money_usd": 1595.0115958006104
+   },
+   "worst": [
+    "bits",
+    158.97435897435898
+   ]
+  },
+  {
+   "seed": 3158194019,
+   "identifier": "pulls",
+   "occurrences": 268,
+   "files_changed": 5,
+   "exact_cyan": true,
+   "exact_blue": true,
+   "read_equal": true,
+   "bits": {
+    "cyan": 232,
+    "blue": 52160
+   },
+   "tokens": {
+    "cyan": 9.25,
+    "blue": 20989.75
+   },
+   "time_s": {
+    "cyan": 1.1542999999392123e-05,
+    "blue": 0.027008012999999664
+   },
+   "read_s_cyan": 5.532299999799761e-05,
+   "energy_J": {
+    "cyan": 0.000750294999960488,
+    "blue": 1.7555208449999782
+   },
+   "money_usd": {
+    "cyan": 4.168305555336045e-11,
+    "blue": 9.752893583333212e-08
+   },
+   "C_over_B": {
+    "bits": 224.82758620689654,
+    "tokens": 2269.162162162162,
+    "time_s": 2339.77414895798,
+    "energy_J": 2339.77414895798,
+    "money_usd": 2339.7741489579794
+   },
+   "worst": [
+    "bits",
+    224.82758620689654
+   ]
+  },
+  {
+   "seed": 3158194020,
+   "identifier": "Weil",
+   "occurrences": 262,
+   "files_changed": 5,
+   "exact_cyan": true,
+   "exact_blue": true,
+   "read_equal": true,
+   "bits": {
+    "cyan": 216,
+    "blue": 109120
+   },
+   "tokens": {
+    "cyan": 8.75,
+    "blue": 20720.0
+   },
+   "time_s": {
+    "cyan": 1.4890000002765191e-05,
+    "blue": 0.015871597000000293
+   },
+   "read_s_cyan": 0.000574970000002395,
+   "energy_J": {
+    "cyan": 0.0009678500001797374,
+    "blue": 1.031653805000019
+   },
+   "money_usd": {
+    "cyan": 5.3769444454429856e-11,
+    "blue": 5.731410027777884e-08
+   },
+   "C_over_B": {
+    "bits": 505.18518518518516,
+    "tokens": 2368.0,
+    "time_s": 1065.9232368739295,
+    "energy_J": 1065.9232368739295,
+    "money_usd": 1065.9232368739297
+   },
+   "worst": [
+    "bits",
+    505.18518518518516
+   ]
+  },
+  {
+   "seed": 3158194021,
+   "identifier": "Mathlib",
+   "occurrences": 281,
+   "files_changed": 10,
+   "exact_cyan": true,
+   "exact_blue": true,
+   "read_equal": true,
+   "bits": {
+    "cyan": 264,
+    "blue": 110048
+   },
+   "tokens": {
+    "cyan": 10.25,
+    "blue": 24064.25
+   },
+   "time_s": {
+    "cyan": 1.2103000003094166e-05,
+    "blue": 0.023853830000007292
+   },
+   "read_s_cyan": 4.479199999707362e-05,
+   "energy_J": {
+    "cyan": 0.0007866950002011208,
+    "blue": 1.550498950000474
+   },
+   "money_usd": {
+    "cyan": 4.370527778895116e-11,
+    "blue": 8.613883055558189e-08
+   },
+   "C_over_B": {
+    "bits": 416.8484848484849,
+    "tokens": 2347.731707317073,
+    "time_s": 1970.9022551358335,
+    "energy_J": 1970.9022551358335,
+    "money_usd": 1970.9022551358332
+   },
+   "worst": [
+    "bits",
+    416.8484848484849
+   ]
+  }
+ ]
+}

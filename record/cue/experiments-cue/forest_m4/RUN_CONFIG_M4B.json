@@ -1,0 +1,11 @@
+{
+ "model": "qwen/qwen3.7-flash",
+ "N": 106,
+ "order": "../forest_m2/ORDER_M2.json (random.Random(2073)), the same 106 cells as FOREST-M2b",
+ "unit_pair_usd": 0.00434,
+ "unit_pair_source": "FOREST-M2b measured: key usage 12.958226311 -> 13.418546025 = $0.4603 over 106 cell pairs (RESULTS_FOREST_M2B.md), $0.004343 per pair",
+ "cell_timeout_s": 300,
+ "cells_at_once": 12,
+ "cap_usd": 2.0,
+ "stop_usd": 1.85
+}

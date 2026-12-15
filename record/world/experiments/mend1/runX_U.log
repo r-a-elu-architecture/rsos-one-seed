@@ -1,0 +1,5 @@
+MEND1X_U | files 21113 | white index 5.85 s | cells 4 | exact cyan 4 blue 4 read-equal 4
+from                     occ 192244 files 19282 | bits     72724 tokens    876346 time    299527 | worst bits 72724
+await                    occ 194456 files 13635 | bits     75679 tokens    971953 time    286127 | worst bits 75679
+None                     occ 242578 files 17399 | bits    111281 tokens   1021234 time    440318 | worst bits 111281
+hass                     occ 328237 files 16171 | bits    123592 tokens   1620410 time    342404 | worst bits 123592

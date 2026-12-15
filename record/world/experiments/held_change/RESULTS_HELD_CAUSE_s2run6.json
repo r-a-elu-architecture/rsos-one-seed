@@ -1,0 +1,91 @@
+{
+ "host": "F:\\FROM_CLAUDE\\soup2_work\\forest\\tree",
+ "tag": "s2run6",
+ "seed_base": 2847909975,
+ "files": 15346,
+ "white_index_s": 20.93856899999082,
+ "cells": [
+  {
+   "seed": 2847909975,
+   "identifier": "name",
+   "occurrences": 65513,
+   "files_changed": 6010,
+   "exact_cyan": true,
+   "exact_blue": true,
+   "read_equal": true,
+   "bits": {
+    "cyan": 216,
+    "blue": 9885088
+   },
+   "tokens": {
+    "cyan": 8.75,
+    "blue": 2853437.75
+   },
+   "time_s": {
+    "cyan": 4.8200017772614956e-05,
+    "blue": 70.66283230000408
+   },
+   "read_s_cyan": 0.0017537999956402928,
+   "energy_J": {
+    "cyan": 0.003133001155219972,
+    "blue": 4593.084099500265
+   },
+   "money_usd": {
+    "cyan": 1.7405561973444291e-10,
+    "blue": 0.0002551713388611259
+   },
+   "C_over_B": {
+    "bits": 45764.2962962963,
+    "tokens": 326107.17142857146,
+    "time_s": 1466033.3245800475,
+    "energy_J": 1466033.3245800475,
+    "money_usd": 1466033.3245800477
+   },
+   "worst": [
+    "bits",
+    45764.2962962963
+   ]
+  },
+  {
+   "seed": 2847909976,
+   "identifier": "name",
+   "occurrences": 65513,
+   "files_changed": 6010,
+   "exact_cyan": true,
+   "exact_blue": true,
+   "read_equal": true,
+   "bits": {
+    "cyan": 216,
+    "blue": 9885248
+   },
+   "tokens": {
+    "cyan": 8.75,
+    "blue": 2853437.75
+   },
+   "time_s": {
+    "cyan": 6.10999995842576e-05,
+    "blue": 74.3877727999934
+   },
+   "read_s_cyan": 0.0019783999887295067,
+   "energy_J": {
+    "cyan": 0.003971499972976744,
+    "blue": 4835.205231999571
+   },
+   "money_usd": {
+    "cyan": 2.2063888738759692e-10,
+    "blue": 0.00026862251288886505
+   },
+   "C_over_B": {
+    "bits": 45765.03703703704,
+    "tokens": 326107.17142857146,
+    "time_s": 1217475.8315245453,
+    "energy_J": 1217475.8315245453,
+    "money_usd": 1217475.8315245453
+   },
+   "worst": [
+    "bits",
+    45765.03703703704
+   ]
+  }
+ ]
+}

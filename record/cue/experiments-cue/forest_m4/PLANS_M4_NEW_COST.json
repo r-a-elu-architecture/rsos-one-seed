@@ -1,0 +1,17 @@
+{
+ "model": "qwen/qwen3.7-flash",
+ "user_tasks": 4,
+ "wire": {
+  "calls": 8,
+  "prompt_tokens": 12044,
+  "completion_tokens": 32517,
+  "cost": 0.00455781,
+  "calls_without_cost": 0
+ },
+ "seconds_per_process": [
+  101.1,
+  87.1,
+  43.1,
+  32.0
+ ]
+}

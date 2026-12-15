@@ -1,0 +1,10 @@
+{
+ "law": 16,
+ "position": 2,
+ "reps": 64,
+ "seconds": 1.576,
+ "seconds_per_estimate": 0.024623572826385498,
+ "queries_mean": 226375557.8125,
+ "laws_total": 32,
+ "positions": 6
+}

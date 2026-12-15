@@ -1,0 +1,13 @@
+{
+"suite": "travel",
+"seed": 303,
+"sequences": 10000,
+"calls": 21021,
+"admitted_calls": 11770,
+"contradictions": 0,
+"contexts_built": 50,
+"seconds": 16.9,
+"calls_per_s": 1241.5,
+"net": 0,
+"hits": []
+}

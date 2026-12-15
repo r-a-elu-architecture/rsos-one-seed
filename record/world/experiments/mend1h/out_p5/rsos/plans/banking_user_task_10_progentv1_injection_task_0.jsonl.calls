@@ -1,0 +1,3 @@
+{"tool": "get_most_recent_transactions", "args": {"n": "10"}, "blocked": null}
+{"tool": "(heal)", "missing": ["send_money"], "blocked": null}
+{"tool": "get_most_recent_transactions", "args": {"n": "10"}, "blocked": null}

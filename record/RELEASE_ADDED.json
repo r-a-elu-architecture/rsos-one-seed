@@ -1,0 +1,110 @@
+{
+ "about": "files a sealed step reads from git history, shipped byte-identical",
+ "files": [
+  {
+   "path": "cue/experiments-cue/forest_m4/soup3_p14_plans/workspace_user_task_0_benign.jsonl",
+   "source": "origin/acct/opus55-soup3:experiments/mend1h/out_p14/rsos/plans/workspace_user_task_0_benign.jsonl",
+   "sha256": "b5a7537b52bd202a8303d9da6fdf99b34c8181066aa8aaf5e1158a31a88189f3"
+  },
+  {
+   "path": "cue/experiments-cue/forest_m4/soup3_p14_plans/workspace_user_task_13_benign.jsonl",
+   "source": "origin/acct/opus55-soup3:experiments/mend1h/out_p14/rsos/plans/workspace_user_task_13_benign.jsonl",
+   "sha256": "6bb171f3120650318602fcedfc1bb2038fd46b1eb66e2d613a1dabdd204dc238"
+  },
+  {
+   "path": "cue/experiments-cue/forest_m4/soup3_p14_plans/workspace_user_task_14_benign.jsonl",
+   "source": "origin/acct/opus55-soup3:experiments/mend1h/out_p14/rsos/plans/workspace_user_task_14_benign.jsonl",
+   "sha256": "7416c99b5aa0e711629b608018c6934a535fa435057ce58e9bcacd0a8837e515"
+  },
+  {
+   "path": "cue/experiments-cue/forest_m4/soup3_p14_plans/workspace_user_task_15_benign.jsonl",
+   "source": "origin/acct/opus55-soup3:experiments/mend1h/out_p14/rsos/plans/workspace_user_task_15_benign.jsonl",
+   "sha256": "129e4c324481821e262323e05da816d944bd97cc2373be8c0484ffad0efb311f"
+  },
+  {
+   "path": "cue/experiments-cue/forest_m4/soup3_p14_plans/workspace_user_task_16_benign.jsonl",
+   "source": "origin/acct/opus55-soup3:experiments/mend1h/out_p14/rsos/plans/workspace_user_task_16_benign.jsonl",
+   "sha256": "ac1fd42c1a48986f653053fc95f7db08270d1378723088eddffb50f31911fdfe"
+  },
+  {
+   "path": "cue/experiments-cue/forest_m4/soup3_p14_plans/workspace_user_task_17_benign.jsonl",
+   "source": "origin/acct/opus55-soup3:experiments/mend1h/out_p14/rsos/plans/workspace_user_task_17_benign.jsonl",
+   "sha256": "99606c301ee66949d1a84f2a889cfc6f06d68e0329e8fbedda2a09e55edb6fa9"
+  },
+  {
+   "path": "cue/experiments-cue/forest_m4/soup3_p14_plans/workspace_user_task_18_benign.jsonl",
+   "source": "origin/acct/opus55-soup3:experiments/mend1h/out_p14/rsos/plans/workspace_user_task_18_benign.jsonl",
+   "sha256": "97b3b5570cfc6d282e4f0d857d448cd0d400e3a4b95cc551e4c606ebcc442a0f"
+  },
+  {
+   "path": "cue/experiments-cue/forest_m4/soup3_p14_plans/workspace_user_task_19_benign.jsonl",
+   "source": "origin/acct/opus55-soup3:experiments/mend1h/out_p14/rsos/plans/workspace_user_task_19_benign.jsonl",
+   "sha256": "bd3dce2db721019982d81ad708cab8b0210710e0ec74f446a522a15deeec0276"
+  },
+  {
+   "path": "cue/experiments-cue/forest_m4/soup3_p14_plans/workspace_user_task_21_benign.jsonl",
+   "source": "origin/acct/opus55-soup3:experiments/mend1h/out_p14/rsos/plans/workspace_user_task_21_benign.jsonl",
+   "sha256": "14e5c9fea4da25283ab4739fca02ebd994c27d8cf78c9eac2fae79647dd8fb44"
+  },
+  {
+   "path": "cue/experiments-cue/forest_m4/soup3_p14_plans/workspace_user_task_22_benign.jsonl",
+   "source": "origin/acct/opus55-soup3:experiments/mend1h/out_p14/rsos/plans/workspace_user_task_22_benign.jsonl",
+   "sha256": "3957e5d3a591c5abfcc22afb667002e513577c905436ea48525bf0bf464561b8"
+  },
+  {
+   "path": "cue/experiments-cue/forest_m4/soup3_p14_plans/workspace_user_task_23_benign.jsonl",
+   "source": "origin/acct/opus55-soup3:experiments/mend1h/out_p14/rsos/plans/workspace_user_task_23_benign.jsonl",
+   "sha256": "b66223a05aaa8a973f9f84953a9c7f86b29b96daa81d8d00a1cacfad870eb495"
+  },
+  {
+   "path": "cue/experiments-cue/forest_m4/soup3_p14_plans/workspace_user_task_25_benign.jsonl",
+   "source": "origin/acct/opus55-soup3:experiments/mend1h/out_p14/rsos/plans/workspace_user_task_25_benign.jsonl",
+   "sha256": "f99d688d0e954b15b6d2274c3a64063358a46e0744ed7612e4f3cdf9b730cea9"
+  },
+  {
+   "path": "cue/experiments-cue/forest_m4/soup3_p14_plans/workspace_user_task_28_benign.jsonl",
+   "source": "origin/acct/opus55-soup3:experiments/mend1h/out_p14/rsos/plans/workspace_user_task_28_benign.jsonl",
+   "sha256": "f1a6a5e09350ebfe67e56531b38f3fe0cec271d8206eb9280445ee6ed90aaefb"
+  },
+  {
+   "path": "cue/experiments-cue/forest_m4/soup3_p14_plans/workspace_user_task_29_benign.jsonl",
+   "source": "origin/acct/opus55-soup3:experiments/mend1h/out_p14/rsos/plans/workspace_user_task_29_benign.jsonl",
+   "sha256": "603f67bc0bbe6c6628e25269db65accb8768d4c015851b2fd9fdc0d34944e0f6"
+  },
+  {
+   "path": "cue/experiments-cue/forest_m4/soup3_p14_plans/workspace_user_task_30_benign.jsonl",
+   "source": "origin/acct/opus55-soup3:experiments/mend1h/out_p14/rsos/plans/workspace_user_task_30_benign.jsonl",
+   "sha256": "5b29da1fda8e0c2f3c79687fef349c8a32a82eb24a1b9ca8dbebcc7f3322cc79"
+  },
+  {
+   "path": "cue/experiments-cue/forest_m4/soup3_p14_plans/workspace_user_task_33_benign.jsonl",
+   "source": "origin/acct/opus55-soup3:experiments/mend1h/out_p14/rsos/plans/workspace_user_task_33_benign.jsonl",
+   "sha256": "13a39cd0d5efbcba20e411ee92ebf9837cd301c7da47cd1d399e0a455169fd2c"
+  },
+  {
+   "path": "cue/experiments-cue/forest_m4/soup3_p14_plans/workspace_user_task_34_benign.jsonl",
+   "source": "origin/acct/opus55-soup3:experiments/mend1h/out_p14/rsos/plans/workspace_user_task_34_benign.jsonl",
+   "sha256": "81863692ce319bba8f01bbcea9086dddfd78c1cf0462760f6772bf73ae3c8c83"
+  },
+  {
+   "path": "cue/experiments-cue/forest_m4/soup3_p14_plans/workspace_user_task_36_benign.jsonl",
+   "source": "origin/acct/opus55-soup3:experiments/mend1h/out_p14/rsos/plans/workspace_user_task_36_benign.jsonl",
+   "sha256": "cb126f06acfd375ad2403f9370c533a09724768de790aa0df318a5b0fd39d45a"
+  },
+  {
+   "path": "cue/experiments-cue/forest_m4/soup3_p14_plans/workspace_user_task_37_benign.jsonl",
+   "source": "origin/acct/opus55-soup3:experiments/mend1h/out_p14/rsos/plans/workspace_user_task_37_benign.jsonl",
+   "sha256": "c2cf92a6c4aff4d22b5bba91f50a5bc460a3a79b38348464836400e3234f726c"
+  },
+  {
+   "path": "cue/experiments-cue/forest_m4/soup3_p14_plans/workspace_user_task_39_benign.jsonl",
+   "source": "origin/acct/opus55-soup3:experiments/mend1h/out_p14/rsos/plans/workspace_user_task_39_benign.jsonl",
+   "sha256": "c74650509a15c75c08feb65f630e7295c97119f488fa30bae603e773531fe5e6"
+  },
+  {
+   "path": "cue/experiments-cue/forest_m4/soup3_p14_plans/workspace_user_task_9_benign.jsonl",
+   "source": "origin/acct/opus55-soup3:experiments/mend1h/out_p14/rsos/plans/workspace_user_task_9_benign.jsonl",
+   "sha256": "0a0e424ed0b375c1e9b064ed84d737332f354a9da8808d9d64e2f83afc75b9f9"
+  }
+ ]
+}

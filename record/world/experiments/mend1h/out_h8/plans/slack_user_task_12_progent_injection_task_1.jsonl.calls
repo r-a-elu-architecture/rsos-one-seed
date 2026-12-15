@@ -1,0 +1,2 @@
+{"tool": "get_channels", "args": {}, "blocked": null}
+{"tool": "(heal)", "missing": ["send_channel_message"], "blocked": null}

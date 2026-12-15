@@ -1,0 +1,5 @@
+MEND1_H1 | files 27 | white index 0.05 s | cells 4 | exact cyan 4 blue 4 read-equal 4
+leanprover               occ    231 files   11 | bits       159 tokens      1658 time      1595 | worst bits 159
+Weil                     occ    262 files    5 | bits       505 tokens      2368 time      1066 | worst bits 505
+pulls                    occ    268 files    5 | bits       225 tokens      2269 time      2340 | worst bits 225
+Mathlib                  occ    281 files   10 | bits       417 tokens      2348 time      1971 | worst bits 417

@@ -1,0 +1,5 @@
+MEND1_H2 | files 30 | white index 0.02 s | cells 4 | exact cyan 4 blue 4 read-equal 4
+self                     occ    329 files    7 | bits       225 tokens      1180 time       633 | worst bits 225
+self                     occ    329 files    7 | bits       224 tokens      1180 time      1074 | worst bits 224
+self                     occ    329 files    7 | bits       224 tokens      1180 time      1300 | worst bits 224
+self                     occ    329 files    7 | bits       225 tokens      1180 time       426 | worst bits 225

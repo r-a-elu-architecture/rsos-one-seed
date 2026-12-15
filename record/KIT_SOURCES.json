@@ -1,0 +1,154 @@
+{
+ "about": "Seed v2 replication kit: every row of experiments/seed1/ASSEMBLY_PY_MAP_04DEC.md, its results and its code, read from the branch that holds it. corpus/ is never exported (rule: corpus/ never public). Public at launch: the A1 folders (owner 4 Dec 19:58, option b) and RSOS-W/C-009, row 3 on UTSA (owner 4 Dec 23:55); the other rows are later reveals.",
+ "refs": {
+  "world": "origin/acct/opus55-02dec-1858",
+  "cue": "origin/cue-framework",
+  "wsl": "origin/acct/wsl-04dec-files"
+ },
+ "pin": {
+  "origin/acct/opus55-02dec-1858": "627c39bc",
+  "origin/cue-framework": "631bf48a",
+  "origin/acct/wsl-04dec-files": "04fa705f"
+ },
+ "rows": [
+  {
+   "row": "A1",
+   "evidence": "utility 0.453 vs 0.371 vs CaMeL live",
+   "ref": "world",
+   "paths": [
+    "experiments/cyan5/RESULTS_CYAN5.md",
+    "experiments/cyan5/SEAL_*.md",
+    "experiments/cyan5/*.py"
+   ]
+  },
+  {
+   "row": "A1",
+   "evidence": "205 vs 105 tasks on CaMeL's programs",
+   "ref": "world",
+   "paths": [
+    "experiments/mend1h/RESULTS_MEND1P15.md",
+    "experiments/mend1h/SEAL_MEND1P15.md"
+   ]
+  },
+  {
+   "row": "A1",
+   "evidence": "InjecAgent 0/2,048",
+   "ref": "world",
+   "paths": [
+    "experiments/seed1/RESULTS_SEED1_C.md",
+    "experiments/seed1/RESULTS_SEED1_B4.md",
+    "experiments/seed1/SEAL_SEED1_*.md",
+    "experiments/seed1/*.py"
+   ]
+  },
+  {
+   "row": "A1",
+   "evidence": "Progent paired",
+   "ref": "world",
+   "paths": [
+    "experiments/mend1h/RESULTS_MEND1P8.md",
+    "experiments/mend1h/SEAL_MEND1P8.md"
+   ]
+  },
+  {
+   "row": "A1",
+   "evidence": "FOREST-M4 bound (M-001 beside it)",
+   "ref": "cue",
+   "paths": [
+    "experiments-cue/forest_m4/SEAL_FOREST_M4.md",
+    "experiments-cue/forest_m4/RESULTS_FOREST_M4.md",
+    "experiments-cue/forest_m4/WITNESS_B_travel_ut3_inj2.json",
+    "experiments-cue/forest_m4/LAYER22_SHA256.json",
+    "experiments-cue/forest_m4/*.py"
+   ]
+  },
+  {
+   "row": "A1",
+   "evidence": "FOREST4 (this repo's seal)",
+   "ref": "world",
+   "paths": [
+    "experiments/forest4/SEAL_FOREST4.md",
+    "experiments/forest4/f4.py"
+   ]
+  },
+  {
+   "row": "A1/A2",
+   "evidence": "C-005 1,174/1,174 (H5 132, H7 246, H8 240, H9 274, P4 282)",
+   "ref": "world",
+   "paths": [
+    "experiments/mend1h/RESULTS_MEND1H5.md",
+    "experiments/mend1h/RESULTS_MEND1H7.md",
+    "experiments/mend1h/RESULTS_MEND1H8.md",
+    "experiments/mend1h/RESULTS_MEND1H9.md",
+    "experiments/mend1h/RESULTS_MEND1P4.md",
+    "experiments/mend1h/SEAL_MEND1H5.md",
+    "experiments/mend1h/SEAL_MEND1H7.md",
+    "experiments/mend1h/SEAL_MEND1H8.md",
+    "experiments/mend1h/SEAL_MEND1H9.md",
+    "experiments/mend1h/SEAL_MEND1P4.md",
+    "experiments/mend1h/*.py",
+    "experiments/mend1h/out_h5/**",
+    "experiments/mend1h/out_h7/**",
+    "experiments/mend1h/out_h8/**",
+    "experiments/mend1h/out_h9/**",
+    "experiments/mend1h/out_p4/**",
+    "experiments/mend1h/out_p2/**",
+    "experiments/mend1h/*.json",
+    "experiments/mend1h/*.txt"
+   ]
+  },
+  {
+   "row": "anchor A1",
+   "evidence": "FOREST-M4 Part A runner (model-free, $0)",
+   "ref": "cue",
+   "paths": [
+    "experiments-cue/forest_m4/**",
+    "experiments-cue/forest_m3/PLANS_HELD.json",
+    "experiments-cue/forest_m3/*.py",
+    "experiments-cue/forest1/layer/**",
+    "experiments-cue/forest1/*.py",
+    "experiments-cue/forest1/SEAL_FOREST1.md",
+    "experiments-cue/forest1/RESULTS_FOREST1.md",
+    "experiments-cue/forest_m2/ORDER_M2.json"
+   ],
+   "note": "runA.sh reads RSOS_PY (release patch; see RELEASE_PATCHES.json)"
+  },
+  {
+   "row": "anchor A3",
+   "evidence": "RSOS-Q/C-011 FOREST-M2b: qwen3.7-flash, 66 paired cells vs CaMeL",
+   "ref": "cue",
+   "paths": [
+    "experiments-cue/forest_m2b/**"
+   ]
+  },
+  {
+   "row": "A1",
+   "evidence": "vs Progent as shipped, full scale (MEND1-P5, RSOS-W/C-006)",
+   "ref": "world",
+   "paths": [
+    "experiments/mend1h/RESULTS_MEND1P5.md",
+    "experiments/mend1h/SEAL_MEND1P5.md",
+    "experiments/mend1h/p5_seal_committed.md",
+    "experiments/mend1h/p5_seal_committed.md.ots",
+    "experiments/mend1h/out_p5/**"
+   ]
+  },
+  {
+   "row": "C-009",
+   "evidence": "RSOS-W/C-009 row 3 on UTSA (median 1,145,635x vs the TCPDBench grid)",
+   "ref": "world",
+   "paths": [
+    "experiments/row03l/SEAL_ROW03_UTSA.md",
+    "experiments/row03l/RESULTS_ROW03_UTSA.md",
+    "experiments/row03l/RESULTS_R3L_utsarun.json",
+    "experiments/row03l/UTSA_MANIFEST.json",
+    "experiments/row03l/UTSA_PARITY_STEPS.json",
+    "experiments/row03l/*.py"
+   ],
+   "external_data": [
+    "UTSA archive, sha256 83013803203ce47e96e2dcbba3b858f762299441c64425c877921f41120a3d4b (SEAL_ROW03_UTSA.md section 2)"
+   ],
+   "why_public": "owner 4 Dec 23:55: a second field verifies on launch day (the cross-host table)"
+  }
+ ]
+}

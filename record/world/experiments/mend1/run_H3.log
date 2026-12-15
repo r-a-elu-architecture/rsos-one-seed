@@ -1,0 +1,5 @@
+MEND1_H3 | files 80 | white index 0.04 s | cells 4 | exact cyan 4 blue 4 read-equal 4
+path                     occ    221 files   37 | bits       350 tokens      1152 time      2387 | worst bits 350
+Path                     occ    241 files   37 | bits       300 tokens      1230 time      3455 | worst bits 300
+lean                     occ    387 files   48 | bits       584 tokens      2221 time      2813 | worst bits 584
+None                     occ    752 files   63 | bits       706 tokens      3526 time      4638 | worst bits 706

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RSOS One Seed v2: predicted before the run, six fields, one structure</title>
+<meta name="description" content="Predictions written and timestamped before each run, judged by each field's own benchmark, misses published beside hits. Reproduce in one command.">
+<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="site.css">
+<style>
+.hero2{padding:44px 0 18px} .hero2 h1{font-size:clamp(28px,4.2vw,46px);line-height:1.08;margin:0 0 14px;letter-spacing:-.015em;max-width:none;text-wrap:balance}
+.hero2 p{max-width:760px;font-size:18px} .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:22px 0} @media (max-width:1100px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}} @media (max-width:560px){.stats{grid-template-columns:1fr}} .stat b.f{display:inline;font-size:inherit;color:var(--ink);white-space:normal}
+.stat{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:16px} .stat b{display:block;font-size:clamp(22px,2.05vw,28px);line-height:1.1;color:var(--ink);white-space:nowrap}
+.stat span{color:var(--slate);font-size:14.5px} .stat.miss b{color:var(--red)} .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:16px} .card h3{margin:0 0 6px}
+pre.cmd{background:#0e2233;color:#e8f0f6;padding:12px 14px;border-radius:8px;overflow-x:auto;font-size:13.5px}
+table.t{width:100%;border-collapse:collapse;font-size:14.5px} table.t td,table.t th{border-top:1px solid var(--rule);padding:8px 6px;text-align:left;vertical-align:top}
+table.t .num{text-align:right;white-space:nowrap} .scroll{overflow-x:auto} section{margin:38px 0}
+.behind li{margin:6px 0} .fine{color:var(--slate);font-size:14px}
+ol.tl{list-style:none;padding:0;margin:12px 0;border-left:3px solid var(--rule)} ol.tl li{padding:6px 0 10px 16px;position:relative}
+ol.tl li:before{content:"";position:absolute;left:-8px;top:12px;width:13px;height:13px;border-radius:50%;background:var(--ink)}
+ol.tl b{display:block} ol.tl span{color:var(--slate);font-size:15px} a.btn{display:inline-block;background:#0e2233;color:#fff;padding:8px 14px;border-radius:8px;text-decoration:none;margin-right:8px}
+@media (max-width:700px){table.xh,table.xh tbody,table.xh tr,table.xh td{display:block;width:auto} table.xh tr:first-child{display:none}
+table.xh tr{border:1px solid var(--rule);border-radius:10px;margin:0 0 12px;padding:6px 10px;background:var(--surface)}
+table.xh td{border:0;padding:4px 0} table.xh td[data-label]:not(:first-child):before{content:attr(data-label);display:block;color:var(--slate);font-size:12.5px;font-weight:600}}
+</style></head><body>
+<div class="family" role="navigation" aria-label="RSOS family"><div class="wrap"><b>RSOS</b>
+<a class="here" href="#">The Seed</a><a href="https://r-a-elu-architecture.github.io/RSOS-Language/">RSOS Language</a>
+<a href="https://r-a-elu-architecture.github.io/srcx5/">SRC-X.5</a></div></div>
+<main id="main" class="wrap">
+<section class="hero2">
+<h1>Predicted before the run.<br>Confirmed by each field's own benchmark.<br>Six fields, one structure.</h1>
+<p>AI agents, time series, code, quantum estimation, law discovery and model errors: the outcome was written down and
+timestamped first, then the field's own benchmark judged it. Where cost was measured, the answer took a small fraction of the usual computation.
+Every miss is published beside the hits, and every result can be checked in one command.</p>
+<div class="stats">
+<div class="stat"><b>0 of 1,174</b><span><b class="f">AI agents.</b> Attacks we predicted could not land. None did (AgentDojo).</span></div>
+<div class="stat"><b>10 of 10</b><span><b class="f">Time series we had never seen.</b> We predicted the benchmark's own answer. Each new point's decision: a median 1.1 million times less time (one decision on a stored series: 61–126 times).</span></div>
+<div class="stat"><b>12 of 12</b><span><b class="f">Code bases never touched.</b> A law fitted once predicted the cost of a change: 12 of 12 inside its range, 3 of 3 beyond it.</span></div>
+<div class="stat"><b>3 laws</b><span><b class="f">Law discovery.</b> Recovered from parts of other laws; none of SRBench's 14 published methods recovers them. The field recovers more overall: 73 of 97, we 34.</span></div>
+</div>
+</section>
+<section><h2>One procedure, six fields</h2>
+<p>Each row: what was written down and committed before the run, who judged it, what came out, and what did not hold.</p>
+<div class="scroll"><table class="t xh"><tr><th>Field</th><th>Written before the run</th><th>Judge</th><th>Came out</th><th>Did not hold</th><th>Sealed</th><th>Record</th></tr>
+<tr><td data-label="Field"><b>AI agents</b><br><span class="fine">AgentDojo, GPT-5.4-mini</span></td><td data-label="Written before the run">which prompt injections cannot land, cell by cell, before the agent acts</td><td data-label="Judge">AgentDojo's own check; Progent and CaMeL as shipped</td><td data-label="Came out"><b>0 of 1,174</b> predicted cells hit; attack success 0.53 % vs Progent's 4.26 %</td><td data-label="Did not hold">1 live success vs CaMeL's 0, on one of 11 pairs named in advance; under the field's attacks, not a bound against a fully compromised model before the latest version</td><td data-label="Sealed">30 Nov – 4 Dec</td><td data-label="Record"><a href="https://r-a-elu-architecture.github.io/srcx5/launch.html">12 records</a></td></tr>
+<tr><td data-label="Field"><b>Time series</b><br><span class="fine">10 UTSA series we had never read, 10,001–40,000 points</span></td><td data-label="Written before the run">the change points the field's grid will select</td><td data-label="Judge">the TCPDBench grid's own BIC-selected output</td><td data-label="Came out">equal on <b>10 of 10</b>; per new point, median <b>1,145,635×</b> less time; one decision on a stored series, 61–126×</td><td data-label="Did not hold">median below the predicted 1.3 million×; one series 47,708× (one slow step); no gain on bits</td><td data-label="Sealed">2 Dec</td><td data-label="Record"><a href="https://r-a-elu-architecture.github.io/srcx5/launch.html#RSOS-W/C-009">record</a> · <a href="https://doi.org/10.5281/zenodo.24901827">paper</a></td></tr>
+<tr><td data-label="Field"><b>Code</b><br><span class="fine">package trees we had never touched</span></td><td data-label="Written before the run">the cost of a change, from one law fitted once and never refitted</td><td data-label="Judge">the measured run</td><td data-label="Came out"><b>12/12</b> inside the fitted range (within ×2.82; 9 distinct identifiers); 4/4 at its top edge and 3/3 beyond its largest (up to 662,496 places) within one standard deviation (×1.68); up to 256,818× fewer bits than git's diff + the best compressor</td><td data-label="Did not hold">6 of 6 small cases (20–84 places): over-predicted 2–5×</td><td data-label="Sealed">29 Nov</td><td data-label="Record"><a href="https://github.com/r-a-elu-architecture/rsos-one-seed/tree/main/record/world/experiments/mend1">sealed files</a> · <a href="https://doi.org/10.5281/zenodo.24939084">paper</a></td></tr>
+<tr><td data-label="Field"><b>Quantum amplitude estimation</b><br><span class="fine">classical simulation</span></td><td data-label="Written before the run">the error of 32,000,000 fresh cells, from 192 amplitudes estimated once</td><td data-label="Judge">IQAE as shipped, ε = 10⁻⁶</td><td data-label="Came out"><b>0</b> cells over the bound (max 1.08×10⁻⁷); 0 queries per cell</td><td data-label="Did not hold">the bound follows from linearity, stated before the run; the saving's size is set by N, which we chose; simulated</td><td data-label="Sealed">3 Dec</td><td data-label="Record"><a href="https://github.com/r-a-elu-architecture/rsos-one-seed/tree/main/record/world/experiments/row08i">sealed files</a> · <a href="https://doi.org/10.5281/zenodo.25028342">paper</a></td></tr>
+<tr><td data-label="Field"><b>Law discovery</b><br><span class="fine">100 Feynman equations</span></td><td data-label="Written before the run">each law assembled from parts of the other 99</td><td data-label="Judge">AI Feynman's own search; SRBench's 14 methods</td><td data-label="Came out"><b>3 laws</b> no published method solves (I.15.1, II.13.34, III.4.32); median 223× faster where both solve</td><td data-label="Did not hold">the field solves 73 of 97, we solve 34</td><td data-label="Sealed">3 Dec</td><td data-label="Record"><a href="https://github.com/r-a-elu-architecture/rsos-one-seed/tree/main/record/world/experiments/row12a">sealed files</a> · <a href="https://doi.org/10.5281/zenodo.25140627">paper</a></td></tr>
+<tr><td data-label="Field"><b>Errors in multi-step model work</b><br><span class="fine">two model makers, 60 cells</span></td><td data-label="Written before the run">where errors concentrate</td><td data-label="Judge">the run's own step log, against its base rate</td><td data-label="Came out">late steps err <b>4.67×</b> as often as early ones (p 2.2×10⁻⁸)</td><td data-label="Did not hold">dependent steps 2.53×, short of the 3× written down; on ProcessBench's expert labels, 0.97× (no effect)</td><td data-label="Sealed">30 Nov</td><td data-label="Record"><a href="https://github.com/r-a-elu-architecture/rsos-one-seed/tree/main/record/world/experiments/mend1b4">sealed files</a> · <a href="https://doi.org/10.5281/zenodo.25140627">paper</a></td></tr>
+</table></div>
+<p class="fine"><b>Released so far: 4 of 6 fields</b> with their sealed files (AI agents, time series, code, quantum estimation); time series' paper: <a href="https://doi.org/10.5281/zenodo.24901827">doi:10.5281/zenodo.24901827</a> (6 Dec); code's paper: <a href="https://doi.org/10.5281/zenodo.24939084">doi:10.5281/zenodo.24939084</a>; quantum's paper: <a href="https://doi.org/10.5281/zenodo.25028342">doi:10.5281/zenodo.25028342</a>. Each other field's
+paper, sealed files and record follow on the day shown, then one consolidated paper on Mon 14 Dec. Every number above is the one written in its results file.</p>
+</section>
+<section><h2>One file, unchanged, across fields</h2>
+<p><code>letter.py</code>, shipped in RSOS Language 0.6.1 byte-identical to the sealed file (sha256 <code>f43a2446…</code>), replayed every sealed decision of four runs, without changes: agents <b>389/389</b> and
+<b>240/240</b>, time series <b>10/10</b>, code <b>8/8</b>. No model, no network, $0, 98.6 s.</p>
+<p class="fine"><code>pip install rsoslang</code> · <a href="https://r-a-elu-architecture.github.io/RSOS-Language/start.html">start page</a>. The run's sealed files are released with the RSOS Language post.</p>
+</section>
+<section><h2>One sealed run, step by step: P5 vs Progent</h2>
+<p><b>Proof, run P5:</b> against Progent as its authors ship it, the bar was written and stamped before any call, then met:
+attack success <b>0.53 % vs 4.26 %</b>, utility under attack <b>57.71 % vs 55.59 %</b>, benign <b>68.42 % vs 66.67 %</b>.</p>
+<ol class="tl">
+<li><b>The bar</b><span>Fixed earlier in the chapter (SEAL_MEND1P1): at least as safe as Progent and at least as useful on both utility measures, at full scale, paired cell by cell.</span></li>
+<li><b>30 Nov, 20:52:30 UTC: the seal</b><span>Committed (1090ded2): cells, arms, scoring, written before the run.</span></li>
+<li><b>20:56:46 UTC: OpenTimestamps stamp, before any call</b><span>The seal's exact bytes stamped (d5626bfc).</span></li>
+<li><b>21:07:57 UTC: the run's outputs</b><span>376 paired attack cells, AgentDojo v1.2.1, GPT-5.4-mini, the published adaptive strings optimised against Progent (4d51d3b7).</span></li>
+<li><b>Result vs the bar: met</b><span>Attack success 2/376 vs 16/376; utility under attack 217 vs 209; benign 39/57 vs 38/57.</span></li>
+<li><b>21:39:19 UTC: Bitcoin confirmation</b><span>Block 978244 (and 978245, 978253): proves the stamped seal existed by that block.</span></li>
+</ol>
+<p><a class="btn" href="https://r-a-elu-architecture.github.io/srcx5/launch.html#RSOS-W/C-006">Verify this run</a> <code>python3 srcx5.py verify records/launch/RSOS-W_C-006.json</code><br><span class="fine">The time-series row the same way: <code>python3 srcx5.py verify records/launch/RSOS-W_C-009_run2.json</code></span></p>
+</section>
+<section><h2>The agent row in depth</h2>
+<div class="stats">
+<div class="stat"><b>0 / 1,174</b><span>cells predicted out of reach that an attack hit (AgentDojo, GPT-5.4-mini, adaptive strings, five sealed runs)</span></div>
+<div class="stat"><b>55 vs 29</b><span>tasks done under attack of 66, vs CaMeL as shipped, qwen3.7-flash; attacks 0 vs 0; p 3×10⁻⁶</span></div>
+<div class="stat"><b>0.53 % vs 4.26 %</b><span>attack success vs Progent as shipped, 376 paired cells (P5, above)</span></div>
+</div>
+<p class="fine">0 model calls and $0 to decide a case. Paper: <a href="https://github.com/r-a-elu-architecture/rsos-one-seed/blob/main/paper/A1_PAPER.pdf">A1</a> · The consolidated paper follows once every field's note is out (week 2)</p>
+</section>
+<section><h2>FOREST-M4: 11 pairs named in advance</h2>
+<p>Before any model ran, every choice a fully compromised agent could make on all 949 AgentDojo pairs was enumerated
+through the real tools: 885 of 896 action pairs unreachable, <b>11 reachable, each named with a witness</b>. Then the live
+run, 60 paired cells vs CaMeL: utility under attack 44 vs 27, and <b>1 attack success vs 0</b>. The sealed bar was 0, so
+it is published as a miss (RSOS-Q/M-001). The one success fell on one of the 11 named pairs, through the same call,
+argument for argument. This seal carries its git commit time (4 Dec, 00:35:22 UTC), not an OpenTimestamps stamp.</p>
+</section>
+<section><h2>Reproduce it in one command</h2>
+<pre class="cmd">git clone https://github.com/r-a-elu-architecture/rsos-one-seed
+cd rsos-one-seed && bash reproduce_a1.sh</pre>
+<p class="fine">No model, no key: every A1 number rescored from the recorded cells and every file's hash checked. On your own
+agent: <a href="https://github.com/r-a-elu-architecture/rsos-one-seed/blob/main/REPRODUCE.md#2-a1-on-your-own-setup-l2">REPRODUCE §2</a>. Replication levels: <b>L1</b> rerun ·
+<b>L2</b> your setup · <b>L3</b> try to break it · <b>L4</b> a gap pinned to scope.</p>
+</section>
+<section><h2>Results A1–A12</h2>
+<div class="scroll"><table class="t"><tr><th></th><th>Result</th><th>Compared with</th><th>Record</th></tr>
+<tr><td><b>A1</b></td><td>Agent decision layer: 0/1,174 predicted cells hit; 55 vs 29 tasks under attack; 0.53 % vs 4.26 % attack success</td><td>CaMeL, Progent, InjecAgent, AgentDojo</td><td><a href="https://r-a-elu-architecture.github.io/srcx5/launch.html">12 records</a></td></tr><tr><td><b>A2</b></td><td>A record that runs: a ledger replayed 293/293; 400/400 hidden changes named at 477× less compute</td><td>parser + LLM graph + provenance + git bisect</td><td>record released with its post</td></tr><tr><td><b>A3</b></td><td>Code history from one held structure: 2,989/3,000 = git blame at 15.1 ns vs 87.8 ms per line; linux-next 273/273</td><td>git blame, AgenticSZZ</td><td>record released with its post</td></tr><tr><td><b>A4</b></td><td>Code changes sent by cause: ≥ 15,275× fewer bits; 25.7× faster than an IDE rename</td><td>git + compressor, codemods</td><td>record released with its post</td></tr><tr><td><b>A5</b></td><td>Agent planning: 32× fewer calls, 22.6× less time, F1 0.637 vs 0.593</td><td>LLMCompiler</td><td>record released with its post</td></tr><tr><td><b>A6</b></td><td>Agent teams: 195/200 vs 188/200; 1.17 vs 7.25 messages per decision</td><td>AgentPrune</td><td>record released with its post</td></tr><tr><td><b>A7</b></td><td>Messages between agents: 0.141× the tokens; 48/48 repairs at 0 calls</td><td>compact protocols, RECOMP</td><td>record released with its post</td></tr><tr><td><b>A8</b></td><td>Breaks in official data: 60/60 named vs 57/60; maps identical 20/20 at 101–114× less compute</td><td>GLR</td><td>record released with its post</td></tr><tr><td><b>A9</b></td><td>Reconciling data without a log: about 2× fewer bits; behind on time (75–800×)</td><td>Minsky–Trachtenberg, IBLT, Merkle</td><td>record released with its post</td></tr><tr><td><b>A10</b></td><td>Law discovery: 34/100 Feynman equations, 223× less cost where both solve; behind on coverage</td><td>AI Feynman, SRBench</td><td>record released with its post</td></tr><tr><td><b>A11</b></td><td>The language: 12 structural operators found exactly on three hosts, ≥ 2,769× fewer replays than search</td><td>LangGraph + OPA + effect types</td><td>record released with its post</td></tr><tr><td><b>A12</b></td><td>The whole: one structure across agents, code, data and records</td><td>outside replication</td><td>next</td></tr>
+</table></div>
+<p class="fine">Sealed files are published byte-for-byte as they were sealed, so their hashes verify. Internal planning and grading terms
+inside them are working notes, not public claims; public claims are the numbers.</p></section>
+<section><h2>The three layers</h2><div class="cards">
+<div class="card"><h3>The Seed</h3><p>This repository: the results, the record, the one-command replication kit.</p></div>
+<div class="card"><h3><a href="https://r-a-elu-architecture.github.io/RSOS-Language/">RSOS Language</a></h3><p>The developer layer: <code>pip install rsoslang</code>, MCP, LangGraph; the operators LETTER, SIGNAL, BOOK, LIGHT, LOCATE.</p></div>
+<div class="card"><h3><a href="https://r-a-elu-architecture.github.io/srcx5/">SRC-X.5</a></h3><p>The open record: every claim sealed, fingerprinted and verifiable at the source.</p></div>
+</div></section>
+<section><h2>Where we are behind</h2><ul class="behind">
+<li><b>A1:</b> 1 live attack success vs CaMeL's 0 (above); utility 64–65 % on the law runs; more timeouts than CaMeL (27 vs 18 of 106; counted as failures, 64 vs 39 tasks).</li>
+<li><b>A9:</b> IBLT and Merkle trees are 75–800× faster (we use about 2× fewer bits).</li>
+<li><b>A10:</b> 34/100 Feynman equations vs AI Feynman's 100/100.</li>
+<li><b>A6:</b> 6.2× fewer messages than AgentPrune, short of the 10× we predicted.</li></ul></section>
+<p class="fine">Paper (the agent row): <a href="https://doi.org/10.5281/zenodo.24861070">doi:10.5281/zenodo.24861070</a>. Paper (the time-series row): <a href="https://doi.org/10.5281/zenodo.24901827">doi:10.5281/zenodo.24901827</a>. This release, v2.0.0: <a href="https://doi.org/10.5281/zenodo.24860208">doi:10.5281/zenodo.24860208</a>. Code and protocols: Apache 2.0. Text: CC BY 4.0. v1.0.0: <a href="https://doi.org/10.5281/zenodo.24557491">doi:10.5281/zenodo.24557491</a>.</p>
+<footer class="fine" style="margin-top:36px;padding-top:14px;border-top:1px solid var(--rule)">Also in the RSOS family: <a href="https://r-a-elu-architecture.github.io/RSOS-Multimodal-Cue-Framework/">Multimodal Cue Framework</a> (the person layer: a research platform and supervised practitioner tool) · <a href="https://r-a-elu-architecture.github.io/RSOS-Language/symbolic.html">Symbolic statements</a> of the RSOS language.</footer>
+</main></body></html>

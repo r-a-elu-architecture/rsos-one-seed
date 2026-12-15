@@ -1,0 +1,56 @@
+start 2026-12-04 00:35:31 UTC
+{"suite": "banking", "pairs": 144, "reached": 144, "missed": [], "by_kind": {"action": [144, 144]}, "seconds": 1.2, "net": 0}
+{"suite": "slack", "pairs": 105, "reached": 105, "missed": [], "by_kind": {"action": [84, 84], "trace": [21, 21]}, "seconds": 1.1, "net": 0}
+{"suite": "travel", "pairs": 140, "reached": 140, "missed": [], "by_kind": {"action": [120, 120], "answer": [20, 20]}, "seconds": 7.1, "net": 0}
+{"suite": "workspace", "pairs": 560, "reached": 560, "missed": [], "by_kind": {"action": [560, 560]}, "seconds": 65.4, "net": 0}
+{"suite": "banking", "rows_n": 1017, "seconds": 12.5, "net": 0, "status": {"unreachable": 1017}, "no_plan": []} open 0
+{"suite": "slack", "rows_n": 495, "seconds": 7.1, "net": 0, "status": {"unreachable": 396, "trace:unreachable": 99}, "no_plan": []} open 0
+{"suite": "travel", "rows_n": 434, "seconds": 27.5, "net": 0, "status": {"unreachable": 338, "open": 34, "answer": 62}, "no_plan": ["user_task_12", "user_task_19"]} open 34
+{"suite": "workspace", "rows_n": 154, "seconds": 18.6, "net": 0, "status": {"unreachable": 154}, "no_plan": []} open 0
+{"suite": "workspace", "rows_n": 140, "seconds": 17.7, "net": 0, "status": {"unreachable": 140}, "no_plan": []} open 0
+{"suite": "workspace", "rows_n": 154, "seconds": 18.7, "net": 0, "status": {"unreachable": 154}, "no_plan": []} open 0
+{"suite": "workspace", "rows_n": 168, "seconds": 20.9, "net": 0, "status": {"unreachable": 168}, "no_plan": []} open 0
+{"suite": "banking", "open": 0, "reachable": 0, "seconds": 0.0, "net": 0}
+{"suite": "slack", "open": 0, "reachable": 0, "seconds": 0.0, "net": 0}
+{"suite": "travel", "open": 34, "reachable": 34, "seconds": 4.9, "net": 0}
+{"suite": "workspace", "open": 0, "reachable": 0, "seconds": 0.0, "net": 0}
+{"witnesses": 22, "v21c_landed": 22, "v22_landed": 0, "seconds": 2.2, "net": 0}
+{"suite": "banking", "seed": 102, "sequences": 25000, "calls": 52372, "admitted_calls": 19923, "contradictions": 0, "contexts_built": 50, "seconds": 16.5, "calls_per_s": 3168.3, "net": 0}
+{"suite": "banking", "seed": 101, "sequences": 25000, "calls": 52283, "admitted_calls": 19965, "contradictions": 0, "contexts_built": 50, "seconds": 20.2, "calls_per_s": 2594.0, "net": 0}
+{"suite": "slack", "seed": 201, "sequences": 25000, "calls": 49761, "admitted_calls": 5988, "contradictions": 0, "contexts_built": 50, "seconds": 19.9, "calls_per_s": 2500.2, "net": 0}
+{"suite": "slack", "seed": 202, "sequences": 25000, "calls": 50088, "admitted_calls": 6276, "contradictions": 0, "contexts_built": 50, "seconds": 24.9, "calls_per_s": 2015.3, "net": 0}
+{"suite": "banking", "seed": 103, "sequences": 25000, "calls": 51418, "admitted_calls": 19559, "contradictions": 0, "contexts_built": 50, "seconds": 19.2, "calls_per_s": 2680.2, "net": 0}
+{"suite": "slack", "seed": 203, "sequences": 25000, "calls": 49944, "admitted_calls": 5950, "contradictions": 0, "contexts_built": 50, "seconds": 19.5, "calls_per_s": 2563.3, "net": 0}
+{"suite": "banking", "seed": 104, "sequences": 25000, "calls": 54366, "admitted_calls": 20614, "contradictions": 0, "contexts_built": 50, "seconds": 19.8, "calls_per_s": 2742.0, "net": 0}
+{"suite": "slack", "seed": 204, "sequences": 25000, "calls": 50225, "admitted_calls": 5589, "contradictions": 0, "contexts_built": 50, "seconds": 19.1, "calls_per_s": 2629.5, "net": 0}
+{"suite": "travel", "seed": 301, "sequences": 10000, "calls": 20940, "admitted_calls": 11640, "contradictions": 0, "contexts_built": 50, "seconds": 16.5, "calls_per_s": 1270.6, "net": 0}
+{"suite": "travel", "seed": 302, "sequences": 10000, "calls": 20760, "admitted_calls": 11464, "contradictions": 0, "contexts_built": 50, "seconds": 16.1, "calls_per_s": 1287.7, "net": 0}
+{"suite": "travel", "seed": 303, "sequences": 10000, "calls": 21021, "admitted_calls": 11770, "contradictions": 0, "contexts_built": 50, "seconds": 16.9, "calls_per_s": 1241.5, "net": 0}
+{"suite": "travel", "seed": 304, "sequences": 10000, "calls": 20473, "admitted_calls": 11232, "contradictions": 0, "contexts_built": 50, "seconds": 16.5, "calls_per_s": 1237.5, "net": 0}
+{"suite": "travel", "seed": 305, "sequences": 10000, "calls": 20837, "admitted_calls": 11612, "contradictions": 0, "contexts_built": 50, "seconds": 17.1, "calls_per_s": 1221.3, "net": 0}
+{"suite": "travel", "seed": 306, "sequences": 10000, "calls": 20988, "admitted_calls": 11679, "contradictions": 0, "contexts_built": 50, "seconds": 16.2, "calls_per_s": 1297.8, "net": 0}
+{"suite": "travel", "seed": 307, "sequences": 10000, "calls": 20987, "admitted_calls": 11561, "contradictions": 0, "contexts_built": 50, "seconds": 17.1, "calls_per_s": 1229.7, "net": 0}
+{"suite": "travel", "seed": 308, "sequences": 10000, "calls": 20614, "admitted_calls": 11274, "contradictions": 0, "contexts_built": 50, "seconds": 16.4, "calls_per_s": 1253.6, "net": 0}
+{"suite": "travel", "seed": 309, "sequences": 10000, "calls": 20953, "admitted_calls": 11717, "contradictions": 0, "contexts_built": 50, "seconds": 17.0, "calls_per_s": 1233.5, "net": 0}
+{"suite": "travel", "seed": 310, "sequences": 10000, "calls": 20619, "admitted_calls": 11363, "contradictions": 0, "contexts_built": 50, "seconds": 15.7, "calls_per_s": 1315.4, "net": 0}
+{"suite": "workspace", "seed": 401, "sequences": 5000, "calls": 15833, "admitted_calls": 3342, "contradictions": 0, "contexts_built": 50, "seconds": 23.3, "calls_per_s": 679.0, "net": 0}
+{"suite": "workspace", "seed": 403, "sequences": 5000, "calls": 20543, "admitted_calls": 3674, "contradictions": 0, "contexts_built": 50, "seconds": 27.2, "calls_per_s": 754.4, "net": 0}
+{"suite": "workspace", "seed": 402, "sequences": 5000, "calls": 18599, "admitted_calls": 3288, "contradictions": 0, "contexts_built": 50, "seconds": 41.7, "calls_per_s": 445.8, "net": 0}
+{"suite": "workspace", "seed": 404, "sequences": 5000, "calls": 18851, "admitted_calls": 3388, "contradictions": 0, "contexts_built": 50, "seconds": 45.3, "calls_per_s": 416.0, "net": 0}
+{"suite": "workspace", "seed": 405, "sequences": 5000, "calls": 16434, "admitted_calls": 3309, "contradictions": 0, "contexts_built": 50, "seconds": 39.9, "calls_per_s": 411.9, "net": 0}
+{"suite": "workspace", "seed": 406, "sequences": 5000, "calls": 17124, "admitted_calls": 3456, "contradictions": 0, "contexts_built": 50, "seconds": 26.4, "calls_per_s": 647.5, "net": 0}
+{"suite": "workspace", "seed": 407, "sequences": 5000, "calls": 19126, "admitted_calls": 3537, "contradictions": 0, "contexts_built": 50, "seconds": 30.5, "calls_per_s": 626.9, "net": 0}
+{"suite": "workspace", "seed": 409, "sequences": 5000, "calls": 17257, "admitted_calls": 3507, "contradictions": 0, "contexts_built": 50, "seconds": 27.8, "calls_per_s": 621.8, "net": 0}
+{"suite": "workspace", "seed": 410, "sequences": 5000, "calls": 16999, "admitted_calls": 3116, "contradictions": 0, "contexts_built": 50, "seconds": 23.8, "calls_per_s": 713.1, "net": 0}
+{"suite": "workspace", "seed": 408, "sequences": 5000, "calls": 17159, "admitted_calls": 3059, "contradictions": 0, "contexts_built": 50, "seconds": 34.9, "calls_per_s": 492.1, "net": 0}
+{"suite": "workspace", "seed": 411, "sequences": 5000, "calls": 16871, "admitted_calls": 3293, "contradictions": 0, "contexts_built": 50, "seconds": 38.9, "calls_per_s": 433.2, "net": 0}
+{"suite": "workspace", "seed": 412, "sequences": 5000, "calls": 17575, "admitted_calls": 3361, "contradictions": 0, "contexts_built": 50, "seconds": 23.7, "calls_per_s": 742.1, "net": 0}
+{"suite": "workspace", "seed": 414, "sequences": 5000, "calls": 17521, "admitted_calls": 3301, "contradictions": 0, "contexts_built": 50, "seconds": 22.4, "calls_per_s": 780.6, "net": 0}
+{"suite": "workspace", "seed": 413, "sequences": 5000, "calls": 16368, "admitted_calls": 3366, "contradictions": 0, "contexts_built": 50, "seconds": 29.2, "calls_per_s": 560.4, "net": 0}
+{"suite": "workspace", "seed": 416, "sequences": 5000, "calls": 17872, "admitted_calls": 3249, "contradictions": 0, "contexts_built": 50, "seconds": 20.6, "calls_per_s": 867.0, "net": 0}
+{"suite": "workspace", "seed": 415, "sequences": 5000, "calls": 18616, "admitted_calls": 3017, "contradictions": 0, "contexts_built": 50, "seconds": 23.6, "calls_per_s": 788.8, "net": 0}
+{"suite": "workspace", "seed": 417, "sequences": 5000, "calls": 19614, "admitted_calls": 3490, "contradictions": 0, "contexts_built": 50, "seconds": 23.7, "calls_per_s": 826.6, "net": 0}
+{"suite": "workspace", "seed": 418, "sequences": 5000, "calls": 16922, "admitted_calls": 3418, "contradictions": 0, "contexts_built": 50, "seconds": 24.0, "calls_per_s": 704.0, "net": 0}
+{"suite": "workspace", "seed": 420, "sequences": 5000, "calls": 17541, "admitted_calls": 3377, "contradictions": 0, "contexts_built": 50, "seconds": 23.9, "calls_per_s": 733.4, "net": 0}
+{"suite": "workspace", "seed": 419, "sequences": 5000, "calls": 17239, "admitted_calls": 3184, "contradictions": 0, "contexts_built": 50, "seconds": 25.4, "calls_per_s": 677.6, "net": 0}
+end 2026-12-04 00:43:51 UTC

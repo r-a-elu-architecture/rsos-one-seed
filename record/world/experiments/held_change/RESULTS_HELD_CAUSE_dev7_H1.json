@@ -1,0 +1,91 @@
+{
+ "host": "C:\\Users\\user\\AppData\\Local\\Temp\\cyan7_H1",
+ "tag": "dev7_H1",
+ "seed_base": 1000,
+ "files": 573,
+ "white_index_s": 1.001357500004815,
+ "cells": [
+  {
+   "seed": 1000,
+   "identifier": "self",
+   "occurrences": 44580,
+   "files_changed": 392,
+   "exact_cyan": true,
+   "exact_blue": true,
+   "read_equal": true,
+   "bits": {
+    "cyan": 216,
+    "blue": 4511072
+   },
+   "tokens": {
+    "cyan": 8.75,
+    "blue": 1239449.5
+   },
+   "time_s": {
+    "cyan": 3.6500015994533896e-05,
+    "blue": 1.1688660999934655
+   },
+   "read_s_cyan": 0.00013840000610798597,
+   "energy_J": {
+    "cyan": 0.0023725010396447033,
+    "blue": 75.97629649957526
+   },
+   "money_usd": {
+    "cyan": 1.3180561331359462e-10,
+    "blue": 4.2209053610875146e-06
+   },
+   "C_over_B": {
+    "bits": 20884.59259259259,
+    "tokens": 141651.37142857144,
+    "time_s": 32023.71473394725,
+    "energy_J": 32023.71473394725,
+    "money_usd": 32023.714733947258
+   },
+   "worst": [
+    "bits",
+    20884.59259259259
+   ]
+  },
+  {
+   "seed": 1001,
+   "identifier": "self",
+   "occurrences": 44580,
+   "files_changed": 392,
+   "exact_cyan": true,
+   "exact_blue": true,
+   "read_equal": true,
+   "bits": {
+    "cyan": 216,
+    "blue": 4513888
+   },
+   "tokens": {
+    "cyan": 8.75,
+    "blue": 1239449.5
+   },
+   "time_s": {
+    "cyan": 3.6600016755983233e-05,
+    "blue": 1.1932114000082947
+   },
+   "read_s_cyan": 0.00012779998360201716,
+   "energy_J": {
+    "cyan": 0.00237900108913891,
+    "blue": 77.55874100053916
+   },
+   "money_usd": {
+    "cyan": 1.321667271743839e-10,
+    "blue": 4.308818944474398e-06
+   },
+   "C_over_B": {
+    "bits": 20897.62962962963,
+    "tokens": 141651.37142857144,
+    "time_s": 32601.38944644699,
+    "energy_J": 32601.38944644699,
+    "money_usd": 32601.389446446992
+   },
+   "worst": [
+    "bits",
+    20897.62962962963
+   ]
+  }
+ ]
+}

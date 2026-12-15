@@ -1,0 +1,15 @@
+{
+ "model": "qwen/qwen3.7-flash",
+ "N": 106,
+ "unit_pair_usd": 0.002,
+ "unit_pair_source": "max of FOREST-M2 key delta per cell (0.2113/106 = 0.001993, forest_m2/RESULTS_FOREST_M2.json) and this unit (key at once 0.003811 for 2 pairs)",
+ "cell_timeout_s": 300,
+ "cells_at_once": 12,
+ "unit": {
+  "key_before": 12.949678305,
+  "key_after_at_once": 12.953488851,
+  "key_lagged": 12.953488851,
+  "errors": 1,
+  "wall_s": 300.0
+ }
+}

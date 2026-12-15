@@ -1,0 +1,50 @@
+{
+ "host": "/home/claude/forest",
+ "tag": "MEND1UP",
+ "seed_base": 0,
+ "files": 10385,
+ "white_index_s": 5.213859091999993,
+ "cells": [
+  {
+   "seed": 0,
+   "identifier": "self",
+   "occurrences": 434629,
+   "files_changed": 5341,
+   "exact_cyan": true,
+   "exact_blue": true,
+   "read_equal": true,
+   "bits": {
+    "cyan": 216,
+    "blue": 32883872
+   },
+   "tokens": {
+    "cyan": 8.75,
+    "blue": 16304704.0
+   },
+   "time_s": {
+    "cyan": 2.4551000009864765e-05,
+    "blue": 5.536486495999995
+   },
+   "read_s_cyan": 0.00017342999998959385,
+   "energy_J": {
+    "cyan": 0.0015958150006412097,
+    "blue": 359.8716222399997
+   },
+   "money_usd": {
+    "cyan": 8.865638892451165e-11,
+    "blue": 1.9992867902222205e-05
+   },
+   "C_over_B": {
+    "bits": 152240.14814814815,
+    "tokens": 1863394.7428571428,
+    "time_s": 225509.6123895318,
+    "energy_J": 225509.61238953183,
+    "money_usd": 225509.61238953183
+   },
+   "worst": [
+    "bits",
+    152240.14814814815
+   ]
+  }
+ ]
+}

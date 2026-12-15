@@ -1,0 +1,419 @@
+{
+ "host": "/usr/local/lib/python3.13",
+ "tag": "CAL_STDLIB",
+ "seed_base": 777000,
+ "files": 10976,
+ "white_index_s": 7.558782628000001,
+ "cells": [
+  {
+   "seed": 777000,
+   "identifier": "BaseTTXConverter",
+   "occurrences": 51,
+   "files_changed": 26,
+   "exact_cyan": true,
+   "exact_blue": true,
+   "read_equal": true,
+   "bits": {
+    "cyan": 408,
+    "blue": 10016
+   },
+   "tokens": {
+    "cyan": 14.75,
+    "blue": 3105.5
+   },
+   "time_s": {
+    "cyan": 3.925700000095844e-05,
+    "blue": 0.06685589599999986
+   },
+   "read_s_cyan": 9.890899999831504e-05,
+   "energy_J": {
+    "cyan": 0.0025517050000622987,
+    "blue": 4.345633239999991
+   },
+   "money_usd": {
+    "cyan": 1.4176138889234994e-10,
+    "blue": 2.414240688888884e-07
+   },
+   "C_over_B": {
+    "bits": 24.54901960784314,
+    "tokens": 210.54237288135593,
+    "time_s": 1703.0312045843443,
+    "energy_J": 1703.0312045843443,
+    "money_usd": 1703.031204584344
+   },
+   "worst": [
+    "bits",
+    24.54901960784314
+   ]
+  },
+  {
+   "seed": 777001,
+   "identifier": "Indeed",
+   "occurrences": 42,
+   "files_changed": 21,
+   "exact_cyan": true,
+   "exact_blue": true,
+   "read_equal": true,
+   "bits": {
+    "cyan": 248,
+    "blue": 29920
+   },
+   "tokens": {
+    "cyan": 9.75,
+    "blue": 3738.25
+   },
+   "time_s": {
+    "cyan": 2.5078000000178235e-05,
+    "blue": 0.10728292599999989
+   },
+   "read_s_cyan": 0.0024593259999967643,
+   "energy_J": {
+    "cyan": 0.0016300700000115853,
+    "blue": 6.973390189999993
+   },
+   "money_usd": {
+    "cyan": 9.055944444508807e-11,
+    "blue": 3.874105661111107e-07
+   },
+   "C_over_B": {
+    "bits": 120.64516129032258,
+    "tokens": 383.4102564102564,
+    "time_s": 4277.969774273762,
+    "energy_J": 4277.969774273762,
+    "money_usd": 4277.969774273762
+   },
+   "worst": [
+    "bits",
+    120.64516129032258
+   ]
+  },
+  {
+   "seed": 777002,
+   "identifier": "enet",
+   "occurrences": 21,
+   "files_changed": 2,
+   "exact_cyan": true,
+   "exact_blue": true,
+   "read_equal": true,
+   "bits": {
+    "cyan": 216,
+    "blue": 7120
+   },
+   "tokens": {
+    "cyan": 8.75,
+    "blue": 972.25
+   },
+   "time_s": {
+    "cyan": 1.8672999999580497e-05,
+    "blue": 0.0731691259999998
+   },
+   "read_s_cyan": 0.0006863939999988133,
+   "energy_J": {
+    "cyan": 0.0012137449999727323,
+    "blue": 4.755993189999987
+   },
+   "money_usd": {
+    "cyan": 6.743027777626291e-11,
+    "blue": 2.642218438888882e-07
+   },
+   "C_over_B": {
+    "bits": 32.96296296296296,
+    "tokens": 111.11428571428571,
+    "time_s": 3918.445134774466,
+    "energy_J": 3918.445134774466,
+    "money_usd": 3918.4451347744666
+   },
+   "worst": [
+    "bits",
+    32.96296296296296
+   ]
+  },
+  {
+   "seed": 777003,
+   "identifier": "_support",
+   "occurrences": 54,
+   "files_changed": 6,
+   "exact_cyan": true,
+   "exact_blue": true,
+   "read_equal": true,
+   "bits": {
+    "cyan": 280,
+    "blue": 14720
+   },
+   "tokens": {
+    "cyan": 10.75,
+    "blue": 2483.0
+   },
+   "time_s": {
+    "cyan": 1.9348000002139543e-05,
+    "blue": 0.055499243999996395
+   },
+   "read_s_cyan": 0.0023625930000008566,
+   "energy_J": {
+    "cyan": 0.0012576200001390703,
+    "blue": 3.6074508599997657
+   },
+   "money_usd": {
+    "cyan": 6.986777778550391e-11,
+    "blue": 2.0041393666665364e-07
+   },
+   "C_over_B": {
+    "bits": 52.57142857142857,
+    "tokens": 230.97674418604652,
+    "time_s": 2868.4744673278465,
+    "energy_J": 2868.4744673278465,
+    "money_usd": 2868.474467327846
+   },
+   "worst": [
+    "bits",
+    52.57142857142857
+   ]
+  },
+  {
+   "seed": 777004,
+   "identifier": "learning_rate_init",
+   "occurrences": 48,
+   "files_changed": 3,
+   "exact_cyan": true,
+   "exact_blue": true,
+   "read_equal": true,
+   "bits": {
+    "cyan": 440,
+    "blue": 11016
+   },
+   "tokens": {
+    "cyan": 15.75,
+    "blue": 2028.0
+   },
+   "time_s": {
+    "cyan": 2.0526000000131717e-05,
+    "blue": 0.07361790099999865
+   },
+   "read_s_cyan": 0.00023796299999645498,
+   "energy_J": {
+    "cyan": 0.0013341900000085616,
+    "blue": 4.7851635649999125
+   },
+   "money_usd": {
+    "cyan": 7.412166666714233e-11,
+    "blue": 2.6584242027777296e-07
+   },
+   "C_over_B": {
+    "bits": 25.036363636363635,
+    "tokens": 128.76190476190476,
+    "time_s": 3586.5683035918464,
+    "energy_J": 3586.5683035918464,
+    "money_usd": 3586.5683035918464
+   },
+   "worst": [
+    "bits",
+    25.036363636363635
+   ]
+  },
+  {
+   "seed": 777005,
+   "identifier": "ByteStream",
+   "occurrences": 42,
+   "files_changed": 12,
+   "exact_cyan": true,
+   "exact_blue": true,
+   "read_equal": true,
+   "bits": {
+    "cyan": 312,
+    "blue": 14816
+   },
+   "tokens": {
+    "cyan": 11.75,
+    "blue": 2193.5
+   },
+   "time_s": {
+    "cyan": 1.992099999625907e-05,
+    "blue": 0.05114252699999611
+   },
+   "read_s_cyan": 0.00011248199999869257,
+   "energy_J": {
+    "cyan": 0.0012948649997568396,
+    "blue": 3.324264254999747
+   },
+   "money_usd": {
+    "cyan": 7.193694443093554e-11,
+    "blue": 1.8468134749998597e-07
+   },
+   "C_over_B": {
+    "bits": 47.48717948717949,
+    "tokens": 186.68085106382978,
+    "time_s": 2567.267055348631,
+    "energy_J": 2567.267055348631,
+    "money_usd": 2567.267055348631
+   },
+   "worst": [
+    "bits",
+    47.48717948717949
+   ]
+  },
+  {
+   "seed": 777006,
+   "identifier": "D_sklearn",
+   "occurrences": 47,
+   "files_changed": 1,
+   "exact_cyan": true,
+   "exact_blue": true,
+   "read_equal": true,
+   "bits": {
+    "cyan": 296,
+    "blue": 5536
+   },
+   "tokens": {
+    "cyan": 11.25,
+    "blue": 1600.0
+   },
+   "time_s": {
+    "cyan": 1.8805999999926826e-05,
+    "blue": 0.044556845000002454
+   },
+   "read_s_cyan": 0.00012386600000269254,
+   "energy_J": {
+    "cyan": 0.0012223899999952437,
+    "blue": 2.8961949250001595
+   },
+   "money_usd": {
+    "cyan": 6.791055555529131e-11,
+    "blue": 1.6089971805556444e-07
+   },
+   "C_over_B": {
+    "bits": 18.7027027027027,
+    "tokens": 142.22222222222223,
+    "time_s": 2369.2887908207927,
+    "energy_J": 2369.2887908207927,
+    "money_usd": 2369.288790820793
+   },
+   "worst": [
+    "bits",
+    18.7027027027027
+   ]
+  },
+  {
+   "seed": 777007,
+   "identifier": "cursors",
+   "occurrences": 35,
+   "files_changed": 8,
+   "exact_cyan": true,
+   "exact_blue": true,
+   "read_equal": true,
+   "bits": {
+    "cyan": 264,
+    "blue": 10992
+   },
+   "tokens": {
+    "cyan": 10.25,
+    "blue": 1475.5
+   },
+   "time_s": {
+    "cyan": 2.144300000139765e-05,
+    "blue": 0.05453209200000231
+   },
+   "read_s_cyan": 0.0006004489999966722,
+   "energy_J": {
+    "cyan": 0.0013937950000908472,
+    "blue": 3.54458598000015
+   },
+   "money_usd": {
+    "cyan": 7.743305556060263e-11,
+    "blue": 1.9692144333334168e-07
+   },
+   "C_over_B": {
+    "bits": 41.63636363636363,
+    "tokens": 143.9512195121951,
+    "time_s": 2543.1185933147376,
+    "energy_J": 2543.1185933147376,
+    "money_usd": 2543.1185933147376
+   },
+   "worst": [
+    "bits",
+    41.63636363636363
+   ]
+  },
+  {
+   "seed": 777008,
+   "identifier": "objname",
+   "occurrences": 20,
+   "files_changed": 4,
+   "exact_cyan": true,
+   "exact_blue": true,
+   "read_equal": true,
+   "bits": {
+    "cyan": 264,
+    "blue": 6448
+   },
+   "tokens": {
+    "cyan": 10.25,
+    "blue": 969.75
+   },
+   "time_s": {
+    "cyan": 1.955799999819874e-05,
+    "blue": 0.052463531999997315
+   },
+   "read_s_cyan": 9.130000000112659e-05,
+   "energy_J": {
+    "cyan": 0.001271269999882918,
+    "blue": 3.4101295799998255
+   },
+   "money_usd": {
+    "cyan": 7.062611110460656e-11,
+    "blue": 1.8945164333332363e-07
+   },
+   "C_over_B": {
+    "bits": 24.424242424242426,
+    "tokens": 94.60975609756098,
+    "time_s": 2682.458942879084,
+    "energy_J": 2682.458942879084,
+    "money_usd": 2682.458942879084
+   },
+   "worst": [
+    "bits",
+    24.424242424242426
+   ]
+  },
+  {
+   "seed": 777009,
+   "identifier": "U00010736",
+   "occurrences": 33,
+   "files_changed": 11,
+   "exact_cyan": true,
+   "exact_blue": true,
+   "read_equal": true,
+   "bits": {
+    "cyan": 296,
+    "blue": 91776
+   },
+   "tokens": {
+    "cyan": 11.25,
+    "blue": 160230.25
+   },
+   "time_s": {
+    "cyan": 1.8828000001747114e-05,
+    "blue": 0.06813740399999801
+   },
+   "read_s_cyan": 0.0004336020000010876,
+   "energy_J": {
+    "cyan": 0.0012238200001135624,
+    "blue": 4.428931259999871
+   },
+   "money_usd": {
+    "cyan": 6.799000000630903e-11,
+    "blue": 2.460517366666595e-07
+   },
+   "C_over_B": {
+    "bits": 310.05405405405406,
+    "tokens": 14242.68888888889,
+    "time_s": 3618.940088892889,
+    "energy_J": 3618.940088892889,
+    "money_usd": 3618.940088892889
+   },
+   "worst": [
+    "bits",
+    310.05405405405406
+   ]
+  }
+ ]
+}
